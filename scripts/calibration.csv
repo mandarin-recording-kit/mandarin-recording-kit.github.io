@@ -1,0 +1,6 @@
+item_id,set,category,hanzi,pinyin_marks,pinyin_numbers,spoken_tones,tone_icons,english,speaker_note,device,session,kind,error_targets,error_type,twin_item_id
+CAL-01,CAL,calibration,妈,mā,ma1,1,→,mother,,laptop,,syllable,,,
+CAL-02,CAL,calibration,麻,má,ma2,2,↗,hemp,,phone,,syllable,,,
+CAL-03,CAL,calibration,马,mǎ,ma3,3,↘↗,horse,,laptop,,syllable,,,
+CAL-04,CAL,calibration,骂,mà,ma4,4,↘,scold,,phone,,syllable,,,
+CAL-05,CAL,calibration,妈妈骑马，马慢，妈妈骂马,mā ma qí mǎ mǎ màn mā ma mà mǎ,ma1 ma5 qi2 ma3 ma3 man4 ma1 ma5 ma4 ma3,1 5 2 3 3 4 1 5 4 3,→ · ↗ ↘↗ ↘↗ ↘ → · ↘ ↘↗,Mom rides the horse; the horse is slow; Mom scolds the horse.,,laptop,,phrase,,,

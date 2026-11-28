@@ -1,0 +1,233 @@
+order,item_id,take_no,set,category,kind,hanzi,pinyin_marks,pinyin_numbers,spoken_tones,tone_icons,english,speaker_note,device,condition,reference_file,error_targets,error_type
+1,CAL-01,1,CAL,calibration,syllable,妈,mā,ma1,1,→,mother,,phone,record,,,
+2,CAL-02,1,CAL,calibration,syllable,麻,má,ma2,2,↗,hemp,,phone,record,,,
+3,CAL-03,1,CAL,calibration,syllable,马,mǎ,ma3,3,↘↗,horse,,phone,record,,,
+4,CAL-04,1,CAL,calibration,syllable,骂,mà,ma4,4,↘,scold,,phone,record,,,
+5,CAL-05,1,CAL,calibration,phrase,妈妈骑马，马慢，妈妈骂马,mā ma qí mǎ mǎ màn mā ma mà mǎ,ma1 ma5 qi2 ma3 ma3 man4 ma1 ma5 ma4 ma3,1 5 2 3 3 4 1 5 4 3,→ · ↗ ↘↗ ↘↗ ↘ → · ↘ ↘↗,Mom rides the horse; the horse is slow; Mom scolds the horse.,,phone,record,,,
+6,R-SYL-003,1,R,single_syllable,syllable,比,bǐ,bi3,3,↘↗,compare,,phone,record,,,
+7,R-SS-001,1,R,short_sentence,phrase,我想点一碗牛肉面。,wǒ xiǎng diǎn yī wǎn niú ròu miàn,wo3 xiang3 dian3 yi1 wan3 niu2 rou4 mian4,3 2 3 4 3 2 4 4,↘↗ ↗ ↘↗ ↘ ↘↗ ↗ ↘ ↘,I'd like to order a bowl of beef noodles.,,phone,record,,,
+8,R-TP-003,1,R,tone_pair,tonePair,医生,yī shēng,yi1 sheng1,1 1,→ →,doctor,,phone,record,,,
+9,R-MP-001,1,R,minimal_pair,word,纸,zhǐ,zhi3,3,↘↗,paper,,phone,record,,,
+10,R-SS-005,1,R,short_sentence,phrase,再来两瓶冰啤酒！,zài lái liǎng píng bīng pí jiǔ,zai4 lai2 liang3 ping2 bing1 pi2 jiu3,4 2 3 2 1 2 3,↘ ↗ ↘↗ ↗ → ↗ ↘↗,Two more bottles of cold beer!,,phone,record,,,
+11,R-TP-005,1,R,tone_pair,tonePair,今年,jīn nián,jin1 nian2,1 2,→ ↗,this year,,phone,record,,,
+12,R-SYL-009,1,R,single_syllable,syllable,赌,dǔ,du3,3,↘↗,gamble,,phone,record,,,
+13,R-MS-011,1,R,medium_sentence,sentence,服务员，请结账，我们想用手机付钱。,fú wù yuán qǐng jié zhàng wǒ men xiǎng yòng shǒu jī fù qián,fu2 wu4 yuan2 qing3 jie2 zhang4 wo3 men5 xiang3 yong4 shou3 ji1 fu4 qian2,2 4 2 3 2 4 3 5 3 4 3 1 4 2,↗ ↘ ↗ ↘↗ ↗ ↘ ↘↗ · ↘↗ ↘ ↘↗ → ↘ ↗,"Waiter, the bill please. We'd like to pay by phone.",,phone,record,,,
+14,R-TP-009,1,R,tone_pair,tonePair,中午,zhōng wǔ,zhong1 wu3,1 3,→ ↘↗,noon,,phone,record,,,
+15,R-SYL-015,1,R,single_syllable,syllable,谈,tán,tan2,2,↗,talk,,phone,record,,,
+16,R-SS-007,1,R,short_sentence,phrase,请问可以打包吗？,qǐng wèn kě yǐ dǎ bāo ma,qing3 wen4 ke3 yi3 da3 bao1 ma5,3 4 2 3 3 1 5,↘↗ ↘ ↗ ↘↗ ↘↗ → ·,"Excuse me, can I get this to go?",,phone,record,,,
+17,R-NEU-005,1,R,neutral,word,好的,hǎo de,hao3 de5,3 5,↘↗ ·,okay,,phone,record,,,
+18,R-SS-009,1,R,short_sentence,phrase,服务员，买单。,fú wù yuán mǎi dān,fu2 wu4 yuan2 mai3 dan1,2 4 2 3 1,↗ ↘ ↗ ↘↗ →,"Waiter, the bill please.",,phone,record,,,
+19,R-MS-013,1,R,medium_sentence,sentence,这双鞋太贵了，我不想买。,zhè shuāng xié tài guì le wǒ bù xiǎng mǎi,zhe4 shuang1 xie2 tai4 gui4 le5 wo3 bu4 xiang3 mai3,4 1 2 4 4 5 3 4 2 3,↘ → ↗ ↘ ↘ · ↘↗ ↘ ↗ ↘↗,"These shoes are too expensive, I don't want to buy them.",,phone,record,,,
+20,R-S33-003,1,R,sandhi_33,word,水果,shuǐ guǒ,shui3 guo3,2 3,↗ ↘↗,fruit,,phone,record,,,
+21,R-TP-011,1,R,tone_pair,tonePair,说话,shuō huà,shuo1 hua4,1 4,→ ↘,speak,,phone,record,,,
+22,R-SS-011,1,R,short_sentence,phrase,少放点盐，好吗？,shǎo fàng diǎn yán hǎo ma,shao3 fang4 dian3 yan2 hao3 ma5,3 4 3 2 3 5,↘↗ ↘ ↘↗ ↗ ↘↗ ·,"Put in a little less salt, okay?",,phone,record,,,
+23,R-SYL-023,1,R,single_syllable,syllable,课,kè,ke4,4,↘,lesson,,phone,record,,,
+24,R-YB-007,1,R,yi_bu,word,一天,yī tiān,yi1 tian1,4 1,↘ →,one day,,phone,record,,,
+25,R-SS-017,1,R,short_sentence,phrase,我只带了一百块。,wǒ zhǐ dài le yī bǎi kuài,wo3 zhi3 dai4 le5 yi1 bai3 kuai4,2 3 4 5 4 3 4,↗ ↘↗ ↘ · ↘ ↘↗ ↘,I only brought one hundred yuan.,,phone,record,,,
+26,R-SYL-027,1,R,single_syllable,syllable,欢,huān,huan1,1,→,joyful,,phone,record,,,
+27,R-TP-013,1,R,tone_pair,tonePair,国家,guó jiā,guo2 jia1,2 1,↗ →,country,,phone,record,,,
+28,R-MS-019,1,R,medium_sentence,sentence,请问，地铁站怎么走？离这里远不远？,qǐng wèn dì tiě zhàn zěn me zǒu lí zhè lǐ yuǎn bu yuǎn,qing3 wen4 di4 tie3 zhan4 zen3 me5 zou3 li2 zhe4 li3 yuan3 bu5 yuan3,3 4 4 3 4 3 5 3 2 4 3 3 5 3,↘↗ ↘ ↘ ↘↗ ↘ ↘↗ · ↘↗ ↗ ↘ ↘↗ ↘↗ · ↘↗,"Excuse me, how do I get to the subway station? Is it far from here?",,phone,record,,,
+29,R-S33-009,1,R,sandhi_33,word,展览,zhǎn lǎn,zhan3 lan3,2 3,↗ ↘↗,exhibition,,phone,record,,,
+30,R-MS-023,1,R,medium_sentence,sentence,坐地铁很快，走路过去要二十多分钟。,zuò dì tiě hěn kuài zǒu lù guò qù yào èr shí duō fēn zhōng,zuo4 di4 tie3 hen3 kuai4 zou3 lu4 guo4 qu4 yao4 er4 shi2 duo1 fen1 zhong1,4 4 3 3 4 3 4 4 4 4 4 2 1 1 1,↘ ↘ ↘↗ ↘↗ ↘ ↘↗ ↘ ↘ ↘ ↘ ↘ ↗ → → →,The subway is fast; walking there takes over twenty minutes.,,phone,record,,,
+31,R-NEU-011,1,R,neutral,word,盘子,pán zi,pan2 zi5,2 5,↗ ·,plate,,phone,record,,,
+32,R-MP-019,1,R,minimal_pair,word,你,nǐ,ni3,3,↘↗,you,,phone,record,,,
+33,R-SS-019,1,R,short_sentence,phrase,我可以试试吗？,wǒ kě yǐ shì shi ma,wo3 ke3 yi3 shi4 shi5 ma5,3 2 3 4 5 5,↘↗ ↗ ↘↗ ↘ · ·,May I try it on?,,phone,record,,,
+34,R-SYL-041,1,R,single_syllable,syllable,姐,jiě,jie3,3,↘↗,older sister,,phone,record,,,
+35,R-SYL-045,1,R,single_syllable,syllable,去,qù,qu4,4,↘,go,,phone,record,,,
+36,R-TP-025,1,R,tone_pair,tonePair,火车,huǒ chē,huo3 che1,3 1,↘↗ →,train,,phone,record,,,
+37,R-SS-023,1,R,short_sentence,phrase,别忘了找零钱！,bié wàng le zhǎo líng qián,bie2 wang4 le5 zhao3 ling2 qian2,2 4 5 3 2 2,↗ ↘ · ↘↗ ↗ ↗,Don't forget to give me my change!,,phone,record,,,
+38,R-SYL-051,1,R,single_syllable,syllable,雪,xuě,xue3,3,↘↗,snow,,phone,record,,,
+39,R-S33-011,1,R,sandhi_33,word,友好,yǒu hǎo,you3 hao3,2 3,↗ ↘↗,friendly,,phone,record,,,
+40,R-NEU-013,1,R,neutral,word,你们,nǐ men,ni3 men5,3 5,↘↗ ·,you (plural),,phone,record,,,
+41,R-SS-033,1,R,short_sentence,phrase,请你慢一点开！,qǐng nǐ màn yī diǎn kāi,qing3 ni3 man4 yi1 dian3 kai1,2 3 4 4 3 1,↗ ↘↗ ↘ ↘ ↘↗ →,Please drive a bit slower!,,phone,record,,,
+42,R-TP-033,1,R,tone_pair,tonePair,保险,bǎo xiǎn,bao3 xian3,2 3,↗ ↘↗,insurance,,phone,record,,,
+43,R-MP-021,1,R,minimal_pair,word,男,nán,nan2,2,↗,male,,phone,record,,,
+44,R-MS-045,1,R,medium_sentence,sentence,你有没有兄弟姐妹？我是家里的独生子。,nǐ yǒu méi yǒu xiōng dì jiě mèi wǒ shì jiā lǐ de dú shēng zǐ,ni3 you3 mei2 you3 xiong1 di4 jie3 mei4 wo3 shi4 jia1 li3 de5 du2 sheng1 zi3,2 3 2 3 1 4 3 4 3 4 1 3 5 2 1 3,↗ ↘↗ ↗ ↘↗ → ↘ ↘↗ ↘ ↘↗ ↘ → ↘↗ · ↗ → ↘↗,Do you have any siblings? I'm an only son.,,phone,record,,,
+45,R-YB-015,1,R,yi_bu,word,不用,bù yòng,bu4 yong4,2 4,↗ ↘,no need,,phone,record,,,
+46,R-MS-047,1,R,medium_sentence,sentence,奶奶年纪大了，我们要多陪陪她。,nǎi nai nián jì dà le wǒ men yào duō péi pei tā,nai3 nai5 nian2 ji4 da4 le5 wo3 men5 yao4 duo1 pei2 pei5 ta1,3 5 2 4 4 5 3 5 4 1 2 5 1,↘↗ · ↗ ↘ ↘ · ↘↗ · ↘ → ↗ · →,"Grandma is getting old, so we should spend more time with her.",,phone,record,,,
+47,R-MP-027,1,R,minimal_pair,word,心,xīn,xin1,1,→,heart,,phone,record,,,
+48,R-SYL-059,1,R,single_syllable,syllable,坡,pō,po1,1,→,slope,,phone,record,,,
+49,R-SS-041,1,R,short_sentence,phrase,今年冬天会下雪吗？,jīn nián dōng tiān huì xià xuě ma,jin1 nian2 dong1 tian1 hui4 xia4 xue3 ma5,1 2 1 1 4 4 3 5,→ ↗ → → ↘ ↘ ↘↗ ·,Will it snow this winter?,,phone,record,,,
+50,R-SYL-061,1,R,single_syllable,syllable,过,guò,guo4,4,↘,pass,,phone,record,,,
+51,R-MS-055,1,R,medium_sentence,sentence,考试以前，你一定要早点睡觉，别太晚。,kǎo shì yǐ qián nǐ yī dìng yào zǎo diǎn shuì jiào bié tài wǎn,kao3 shi4 yi3 qian2 ni3 yi1 ding4 yao4 zao3 dian3 shui4 jiao4 bie2 tai4 wan3,3 4 3 2 3 2 4 4 2 3 4 4 2 4 3,↘↗ ↘ ↘↗ ↗ ↘↗ ↗ ↘ ↘ ↗ ↘↗ ↘ ↘ ↗ ↘ ↘↗,"Before the exam, be sure to go to bed early and not too late.",,phone,record,,,
+52,R-SYL-069,1,R,single_syllable,syllable,迷,mí,mi2,2,↗,lost,,phone,record,,,
+53,R-YB-017,1,R,yi_bu,word,不来,bù lái,bu4 lai2,4 2,↘ ↗,not come,,phone,record,,,
+54,R-ERH-007,1,R,erhua,word,画儿,huàr,hua4,4,↘,picture,,phone,record,,,
+55,R-MS-057,1,R,medium_sentence,sentence,请给我一点时间，我想把这个报告改好。,qǐng gěi wǒ yī diǎn shí jiān wǒ xiǎng bǎ zhè ge bào gào gǎi hǎo,qing3 gei3 wo3 yi1 dian3 shi2 jian1 wo3 xiang3 ba3 zhe4 ge5 bao4 gao4 gai3 hao3,3 2 3 4 3 2 1 3 2 3 4 5 4 4 2 3,↘↗ ↗ ↘↗ ↘ ↘↗ ↗ → ↘↗ ↗ ↘↗ ↘ · ↘ ↘ ↗ ↘↗,Please give me a little time; I want to get this report revised properly.,,phone,record,,,
+56,R-SS-053,1,R,short_sentence,phrase,你想带朋友来吗？,nǐ xiǎng dài péng you lái ma,ni3 xiang3 dai4 peng2 you5 lai2 ma5,2 3 4 2 5 2 5,↗ ↘↗ ↘ ↗ · ↗ ·,Do you want to bring a friend?,,phone,record,,,
+57,R-SYL-083,1,R,single_syllable,syllable,审,shěn,shen3,3,↘↗,examine,,phone,record,,,
+58,R-S33-019,1,R,sandhi_33,phrase,买水果,mǎi shuǐ guǒ,mai3 shui3 guo3,3 2 3,↘↗ ↗ ↘↗,buy fruit,,phone,record,,,
+59,R-SYL-085,1,R,single_syllable,syllable,凿,záo,zao2,2,↗,chisel,,phone,record,,,
+60,R-MS-065,1,R,medium_sentence,sentence,我肚子不舒服，可能是早上吃坏了东西。,wǒ dù zi bù shū fu kě néng shì zǎo shang chī huài le dōng xi,wo3 du4 zi5 bu4 shu1 fu5 ke3 neng2 shi4 zao3 shang5 chi1 huai4 le5 dong1 xi5,3 4 5 4 1 5 3 2 4 3 5 1 4 5 1 5,↘↗ ↘ · ↘ → · ↘↗ ↗ ↘ ↘↗ · → ↘ · → ·,My stomach feels bad; maybe I ate something spoiled this morning.,,phone,record,,,
+61,R-MP-033,1,R,minimal_pair,word,女,nǚ,nv3,3,↘↗,female,,phone,record,,,
+62,R-NEU-021,1,R,neutral,word,时候,shí hou,shi2 hou5,2 5,↗ ·,time; moment,,phone,record,,,
+63,R-SS-055,1,R,short_sentence,phrase,我今天要加班。,wǒ jīn tiān yào jiā bān,wo3 jin1 tian1 yao4 jia1 ban1,3 1 1 4 1 1,↘↗ → → ↘ → →,I have to work overtime today.,,phone,record,,,
+64,R-SYL-089,1,R,single_syllable,syllable,犬,quǎn,quan3,3,↘↗,dog,,phone,record,,,
+65,R-MS-067,1,R,medium_sentence,sentence,这个周末你有什么打算吗？,zhè ge zhōu mò nǐ yǒu shén me dǎ suan ma,zhe4 ge5 zhou1 mo4 ni3 you3 shen2 me5 da3 suan5 ma5,4 5 1 4 2 3 2 5 3 5 5,↘ · → ↘ ↗ ↘↗ ↗ · ↘↗ · ·,Do you have any plans for this weekend?,,phone,record,,,
+66,R-MP-035,1,R,minimal_pair,word,驴,lǘ,lv2,2,↗,donkey,,phone,record,,,
+67,R-SS-059,1,R,short_sentence,phrase,我不想开会。,wǒ bù xiǎng kāi huì,wo3 bu4 xiang3 kai1 hui4,3 4 3 1 4,↘↗ ↘ ↘↗ → ↘,I don't want to have a meeting.,,phone,record,,,
+68,R-ERH-013,1,R,erhua,word,聊天儿,liáo tiānr,liao2 tian1,2 1,↗ →,chat,,phone,record,,,
+69,R-TP-057,1,R,tone_pair,tonePair,尾巴,wěi ba,wei3 ba5,3 5,↘↗ ·,tail,,phone,record,,,
+70,R-YB-021,1,R,yi_bu,word,去不去,qù bu qù,qu4 bu5 qu4,4 5 4,↘ · ↘,go or not,,phone,record,,,
+71,R-NEU-025,1,R,neutral,word,眼睛,yǎn jing,yan3 jing5,3 5,↘↗ ·,eye,,phone,record,,,
+72,R-SYL-095,1,R,single_syllable,syllable,闲,xián,xian2,2,↗,idle,,phone,record,,,
+73,R-MS-069,1,R,medium_sentence,sentence,如果天气好，我们去公园散散步吧。,rú guǒ tiān qì hǎo wǒ men qù gōng yuán sàn san bù ba,ru2 guo3 tian1 qi4 hao3 wo3 men5 qu4 gong1 yuan2 san4 san5 bu4 ba5,2 3 1 4 3 3 5 4 1 2 4 5 4 5,↗ ↘↗ → ↘ ↘↗ ↘↗ · ↘ → ↗ ↘ · ↘ ·,"If the weather is good, let's take a walk in the park.",,phone,record,,,
+74,R-SS-067,1,R,short_sentence,phrase,你哪里不舒服？,nǐ nǎ lǐ bù shū fu,ni3 na3 li3 bu4 shu1 fu5,3 2 3 4 1 5,↘↗ ↗ ↘↗ ↘ → ·,Where do you feel unwell?,,phone,record,,,
+75,R-MS-004,1,R,medium_sentence,sentence,我要一碗牛肉面，再来一杯热茶。,wǒ yào yī wǎn niú ròu miàn zài lái yī bēi rè chá,wo3 yao4 yi1 wan3 niu2 rou4 mian4 zai4 lai2 yi1 bei1 re4 cha2,3 4 4 3 2 4 4 4 2 4 1 4 2,↘↗ ↘ ↘ ↘↗ ↗ ↘ ↘ ↘ ↗ ↘ → ↘ ↗,I'd like a bowl of beef noodles and a cup of hot tea.,,laptop,record,,,
+76,R-SYL-004,1,R,single_syllable,syllable,必,bì,bi4,4,↘,must,,laptop,record,,,
+77,R-NEU-004,1,R,neutral,word,走吧,zǒu ba,zou3 ba5,3 5,↘↗ ·,let's go,,laptop,record,,,
+78,R-YB-002,1,R,yi_bu,word,第一,dì yī,di4 yi1,4 1,↘ →,first,,laptop,record,,,
+79,R-MS-008,1,R,medium_sentence,sentence,今天我请客，你想吃什么就点什么吧！,jīn tiān wǒ qǐng kè nǐ xiǎng chī shén me jiù diǎn shén me ba,jin1 tian1 wo3 qing3 ke4 ni3 xiang3 chi1 shen2 me5 jiu4 dian3 shen2 me5 ba5,1 1 2 3 4 2 3 1 2 5 4 3 2 5 5,→ → ↗ ↘↗ ↘ ↗ ↘↗ → ↗ · ↘ ↘↗ ↗ · ·,"It's my treat today, order whatever you want to eat!",,laptop,record,,,
+80,R-S33-002,1,R,sandhi_33,word,老板,lǎo bǎn,lao3 ban3,2 3,↗ ↘↗,boss,,laptop,record,,,
+81,R-SYL-008,1,R,single_syllable,syllable,方,fāng,fang1,1,→,square,,laptop,record,,,
+82,R-ERH-002,1,R,erhua,word,玩儿,wánr,wan2,2,↗,play,,laptop,record,,,
+83,R-SS-006,1,R,short_sentence,phrase,这个菜好吃吗？,zhè ge cài hǎo chī ma,zhe4 ge5 cai4 hao3 chi1 ma5,4 5 4 3 1 5,↘ · ↘ ↘↗ → ·,Is this dish tasty?,,laptop,record,,,
+84,R-MP-008,1,R,minimal_pair,word,草,cǎo,cao3,3,↘↗,grass,,laptop,record,,,
+85,R-MS-012,1,R,medium_sentence,sentence,这件衣服多少钱？可以便宜一点吗？,zhè jiàn yī fu duō shao qián kě yǐ pián yi yī diǎn ma,zhe4 jian4 yi1 fu5 duo1 shao5 qian2 ke3 yi3 pian2 yi5 yi1 dian3 ma5,4 4 1 5 1 5 2 2 3 2 5 4 3 5,↘ ↘ → · → · ↗ ↗ ↘↗ ↗ · ↘ ↘↗ ·,How much is this piece of clothing? Can it be a bit cheaper?,,laptop,record,,,
+86,R-SYL-016,1,R,single_syllable,syllable,坦,tǎn,tan3,3,↘↗,frank,,laptop,record,,,
+87,R-TP-010,1,R,tone_pair,tonePair,商店,shāng diàn,shang1 dian4,1 4,→ ↘,shop,,laptop,record,,,
+88,R-MP-012,1,R,minimal_pair,word,惨,cǎn,can3,3,↘↗,miserable,,laptop,record,,,
+89,R-YB-006,1,R,yi_bu,word,一个,yī ge,yi1 ge5,2 5,↗ ·,one (measure word),,laptop,record,,,
+90,R-SYL-018,1,R,single_syllable,syllable,劳,láo,lao2,2,↗,labor,,laptop,record,,,
+91,R-SYL-020,1,R,single_syllable,syllable,涝,lào,lao4,4,↘,flood,,laptop,record,,,
+92,R-MS-016,1,R,medium_sentence,sentence,我想看看那个红色的包，可以吗？,wǒ xiǎng kàn kan nà ge hóng sè de bāo kě yǐ ma,wo3 xiang3 kan4 kan5 na4 ge5 hong2 se4 de5 bao1 ke3 yi3 ma5,2 3 4 5 4 5 2 4 5 1 2 3 5,↗ ↘↗ ↘ · ↘ · ↗ ↘ · → ↗ ↘↗ ·,"I'd like to look at that red bag, may I?",,laptop,record,,,
+93,R-MP-014,1,R,minimal_pair,word,苏,sū,su1,1,→,Jiangsu; surname Su,,laptop,record,,,
+94,R-SYL-022,1,R,single_syllable,syllable,可,kě,ke3,3,↘↗,can,,laptop,record,,,
+95,R-SS-016,1,R,short_sentence,phrase,这个不打折吗？,zhè ge bù dǎ zhé ma,zhe4 ge5 bu4 da3 zhe2 ma5,4 5 4 3 2 5,↘ · ↘ ↘↗ ↗ ·,Isn't this on sale?,,laptop,record,,,
+96,R-TP-012,1,R,tone_pair,tonePair,开会,kāi huì,kai1 hui4,1 4,→ ↘,have a meeting,,laptop,record,,,
+97,R-NEU-010,1,R,neutral,word,孩子,hái zi,hai2 zi5,2 5,↗ ·,child,,laptop,record,,,
+98,R-MS-018,1,R,medium_sentence,sentence,你别买太多，家里的东西已经够用了。,nǐ bié mǎi tài duō jiā lǐ de dōng xi yǐ jīng gòu yòng le,ni3 bie2 mai3 tai4 duo1 jia1 li3 de5 dong1 xi5 yi3 jing1 gou4 yong4 le5,3 2 3 4 1 1 3 5 1 5 3 1 4 4 5,↘↗ ↗ ↘↗ ↘ → → ↘↗ · → · ↘↗ → ↘ ↘ ·,"Don't buy too much, we already have enough things at home.",,laptop,record,,,
+99,R-ERH-004,1,R,erhua,word,那儿,nàr,na4,4,↘,there,,laptop,record,,,
+100,R-MP-018,1,R,minimal_pair,word,四,sì,si4,4,↘,four,,laptop,record,,,
+101,R-SYL-034,1,R,single_syllable,syllable,啥,shá,sha2,2,↗,what (colloquial),,laptop,record,,,
+102,R-SS-018,1,R,short_sentence,phrase,有没有大一点的？,yǒu méi yǒu dà yī diǎn de,you3 mei2 you3 da4 yi1 dian3 de5,3 2 3 4 4 3 5,↘↗ ↗ ↘↗ ↘ ↘ ↘↗ ·,Do you have a bigger one?,,laptop,record,,,
+103,R-TP-014,1,R,tone_pair,tonePair,毛衣,máo yī,mao2 yi1,2 1,↗ →,sweater,,laptop,record,,,
+104,R-SYL-038,1,R,single_syllable,syllable,采,cǎi,cai3,3,↘↗,pick,,laptop,record,,,
+105,R-MS-028,1,R,medium_sentence,sentence,今天天气很好，我们一起去公园走走吧！,jīn tiān tiān qì hěn hǎo wǒ men yī qǐ qù gōng yuán zǒu zou ba,jin1 tian1 tian1 qi4 hen3 hao3 wo3 men5 yi1 qi3 qu4 gong1 yuan2 zou3 zou5 ba5,1 1 1 4 2 3 3 5 4 3 4 1 2 2 5 5,→ → → ↘ ↗ ↘↗ ↘↗ · ↘ ↘↗ ↘ → ↗ ↗ · ·,"The weather is lovely today, let's go for a walk in the park!",,laptop,record,,,
+106,R-TP-016,1,R,tone_pair,tonePair,人民,rén mín,ren2 min2,2 2,↗ ↗,the people,,laptop,record,,,
+107,R-YB-010,1,R,yi_bu,word,一点儿,yī diǎnr,yi1 dian3,4 3,↘ ↘↗,a little,,laptop,record,,,
+108,R-SS-022,1,R,short_sentence,phrase,我不买了，谢谢。,wǒ bù mǎi le xiè xie,wo3 bu4 mai3 le5 xie4 xie5,3 4 3 5 4 5,↘↗ ↘ ↘↗ · ↘ ·,"I'm not buying it, thanks.",,laptop,record,,,
+109,R-MS-040,1,R,medium_sentence,sentence,你的哥哥现在在哪个城市工作？,nǐ de gē ge xiàn zài zài nǎ ge chéng shì gōng zuò,ni3 de5 ge1 ge5 xian4 zai4 zai4 na3 ge5 cheng2 shi4 gong1 zuo4,3 5 1 5 4 4 4 3 5 2 4 1 4,↘↗ · → · ↘ ↘ ↘ ↘↗ · ↗ ↘ → ↘,Which city does your older brother work in now?,,laptop,record,,,
+110,R-MP-020,1,R,minimal_pair,word,里,lǐ,li3,3,↘↗,inside,,laptop,record,,,
+111,R-SYL-046,1,R,single_syllable,syllable,区,qū,qu1,1,→,district,,laptop,record,,,
+112,R-ERH-006,1,R,erhua,word,事儿,shìr,shi4,4,↘,matter,,laptop,record,,,
+113,R-MS-044,1,R,medium_sentence,sentence,我的好朋友下个月要结婚了，我很高兴！,wǒ de hǎo péng you xià ge yuè yào jié hūn le wǒ hěn gāo xìng,wo3 de5 hao3 peng2 you5 xia4 ge5 yue4 yao4 jie2 hun1 le5 wo3 hen3 gao1 xing4,3 5 3 2 5 4 5 4 4 2 1 5 2 3 1 4,↘↗ · ↘↗ ↗ · ↘ · ↘ ↘ ↗ → · ↗ ↘↗ → ↘,"My good friend is getting married next month, and I'm very happy!",,laptop,record,,,
+114,R-SYL-054,1,R,single_syllable,syllable,咬,yǎo,yao3,3,↘↗,bite,,laptop,record,,,
+115,R-SYL-056,1,R,single_syllable,syllable,腰,yāo,yao1,1,→,waist,,laptop,record,,,
+116,R-SS-034,1,R,short_sentence,phrase,走路要一刻钟吗？,zǒu lù yào yī kè zhōng ma,zou3 lu4 yao4 yi1 ke4 zhong1 ma5,3 4 4 2 4 1 5,↘↗ ↘ ↘ ↗ ↘ → ·,Does walking take a quarter of an hour?,,laptop,record,,,
+117,R-TP-034,1,R,tone_pair,tonePair,眼镜,yǎn jìng,yan3 jing4,3 4,↘↗ ↘,glasses,,laptop,record,,,
+118,R-SYL-058,1,R,single_syllable,syllable,破,pò,po4,4,↘,broken,,laptop,record,,,
+119,R-SS-038,1,R,short_sentence,phrase,出门带把伞吧。,chū mén dài bǎ sǎn ba,chu1 men2 dai4 ba3 san3 ba5,1 2 4 2 3 5,→ ↗ ↘ ↗ ↘↗ ·,Take an umbrella when you go out.,,laptop,record,,,
+120,R-NEU-016,1,R,neutral,word,弟弟,dì di,di4 di5,4 5,↘ ·,younger brother,,laptop,record,,,
+121,R-TP-036,1,R,tone_pair,tonePair,比赛,bǐ sài,bi3 sai4,3 4,↘↗ ↘,match,,laptop,record,,,
+122,R-MS-048,1,R,medium_sentence,sentence,他是我最好的同学，我们认识很多年了。,tā shì wǒ zuì hǎo de tóng xué wǒ men rèn shi hěn duō nián le,ta1 shi4 wo3 zui4 hao3 de5 tong2 xue2 wo3 men5 ren4 shi5 hen3 duo1 nian2 le5,1 4 3 4 3 5 2 2 3 5 4 5 3 1 2 5,→ ↘ ↘↗ ↘ ↘↗ · ↗ ↗ ↘↗ · ↘ · ↘↗ → ↗ ·,He is my best classmate; we have known each other for many years.,,laptop,record,,,
+123,R-S33-012,1,R,sandhi_33,word,采访,cǎi fǎng,cai3 fang3,2 3,↗ ↘↗,interview,,laptop,record,,,
+124,R-TP-042,1,R,tone_pair,tonePair,面条,miàn tiáo,mian4 tiao2,4 2,↘ ↗,noodles,,laptop,record,,,
+125,R-MP-028,1,R,minimal_pair,word,星,xīng,xing1,1,→,star,,laptop,record,,,
+126,R-SS-042,1,R,short_sentence,phrase,春天来了，花都开了。,chūn tiān lái le huā dōu kāi le,chun1 tian1 lai2 le5 hua1 dou1 kai1 le5,1 1 2 5 1 1 1 5,→ → ↗ · → → → ·,"Spring has come, and the flowers are all in bloom.",,laptop,record,,,
+127,R-SYL-074,1,R,single_syllable,syllable,这,zhè,zhe4,4,↘,this,,laptop,record,,,
+128,R-NEU-020,1,R,neutral,word,石头,shí tou,shi2 tou5,2 5,↗ ·,stone,,laptop,record,,,
+129,R-TP-046,1,R,tone_pair,tonePair,现在,xiàn zài,xian4 zai4,4 4,↘ ↘,now,,laptop,record,,,
+130,R-SS-050,1,R,short_sentence,phrase,我跟朋友不常见面。,wǒ gēn péng you bù cháng jiàn miàn,wo3 gen1 peng2 you5 bu4 chang2 jian4 mian4,3 1 2 5 4 2 4 4,↘↗ → ↗ · ↘ ↗ ↘ ↘,I don't often see my friends.,,laptop,record,,,
+131,R-SYL-078,1,R,single_syllable,syllable,吃,chī,chi1,1,→,eat,,laptop,record,,,
+132,R-MP-032,1,R,minimal_pair,word,路,lù,lu4,4,↘,road,,laptop,record,,,
+133,R-MS-064,1,R,medium_sentence,sentence,别抽烟了，对你的身体一点好处都没有！,bié chōu yān le duì nǐ de shēn tǐ yī diǎn hǎo chu dōu méi yǒu,bie2 chou1 yan1 le5 dui4 ni3 de5 shen1 ti3 yi1 dian3 hao3 chu5 dou1 mei2 you3,2 1 1 5 4 3 5 1 3 4 3 3 5 1 2 3,↗ → → · ↘ ↘↗ · → ↘↗ ↘ ↘↗ ↘↗ · → ↗ ↘↗,Stop smoking; it does your health no good at all!,,laptop,record,,,
+134,R-TP-048,1,R,tone_pair,tonePair,运动,yùn dòng,yun4 dong4,4 4,↘ ↘,exercise,,laptop,record,,,
+135,R-YB-020,1,R,yi_bu,word,是不是,shì bu shì,shi4 bu5 shi4,4 5 4,↘ · ↘,is it or not,,laptop,record,,,
+136,R-SS-054,1,R,short_sentence,phrase,孩子们都在爷爷家。,hái zi men dōu zài yé ye jiā,hai2 zi5 men5 dou1 zai4 ye2 ye5 jia1,2 5 5 1 4 2 5 1,↗ · · → ↘ ↗ · →,The kids are all at grandpa's house.,,laptop,record,,,
+137,R-TP-052,1,R,tone_pair,tonePair,房子,fáng zi,fang2 zi5,2 5,↗ ·,house,,laptop,record,,,
+138,R-SYL-088,1,R,single_syllable,syllable,遭,zāo,zao1,1,→,suffer,,laptop,record,,,
+139,R-MS-066,1,R,medium_sentence,sentence,请你先量一下体温，然后在这里等医生。,qǐng nǐ xiān liáng yī xià tǐ wēn rán hòu zài zhè lǐ děng yī shēng,qing3 ni3 xian1 liang2 yi1 xia4 ti3 wen1 ran2 hou4 zai4 zhe4 li3 deng3 yi1 sheng1,2 3 1 2 2 4 3 1 2 4 4 4 3 3 1 1,↗ ↘↗ → ↗ ↗ ↘ ↘↗ → ↗ ↘ ↘ ↘ ↘↗ ↘↗ → →,"Please take your temperature first, then wait here for the doctor.",,laptop,record,,,
+140,R-TP-054,1,R,tone_pair,tonePair,儿子,ér zi,er2 zi5,2 5,↗ ·,son,,laptop,record,,,
+141,R-SYL-090,1,R,single_syllable,syllable,劝,quàn,quan4,4,↘,persuade,,laptop,record,,,
+142,R-SYL-094,1,R,single_syllable,syllable,先,xiān,xian1,1,→,first,,laptop,record,,,
+143,R-S33-020,1,R,sandhi_33,phrase,我可以,wǒ kě yǐ,wo3 ke3 yi3,3 2 3,↘↗ ↗ ↘↗,I may,,laptop,record,,,
+144,R-MS-068,1,R,medium_sentence,sentence,我想在家好好睡一觉，哪里也不去。,wǒ xiǎng zài jiā hǎo hǎo shuì yī jiào nǎ lǐ yě bù qù,wo3 xiang3 zai4 jia1 hao3 hao3 shui4 yi1 jiao4 na3 li3 ye3 bu4 qu4,2 3 4 1 2 3 4 2 4 2 3 3 2 4,↗ ↘↗ ↘ → ↗ ↘↗ ↘ ↗ ↘ ↗ ↘↗ ↘↗ ↗ ↘,I want to have a good sleep at home and not go anywhere.,,laptop,record,,,
+145,R-SS-066,1,R,short_sentence,phrase,我今天不舒服。,wǒ jīn tiān bù shū fu,wo3 jin1 tian1 bu4 shu1 fu5,3 1 1 4 1 5,↘↗ → → ↘ → ·,I don't feel well today.,,laptop,record,,,
+146,R-MP-042,1,R,minimal_pair,word,湖,hú,hu2,2,↗,lake,,laptop,record,,,
+147,R-TP-060,1,R,tone_pair,tonePair,豆腐,dòu fu,dou4 fu5,4 5,↘ ·,tofu,,laptop,record,,,
+148,R-SYL-100,1,R,single_syllable,syllable,像,xiàng,xiang4,4,↘,resemble,,laptop,record,,,
+149,E-NOSANDHI-017,1,E,short_sentence,phrase,我只带了一百块。,wǒ zhǐ dài le yī bǎi kuài,wo3 zhi3 dai4 le5 yi1 bai3 kuai4,3 3 4 5 4 3 4,↘↗ ↘↗ ↘ · ↘ ↘↗ ↘,I only brought one hundred yuan.,"Say 我 (syllable 1) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 只. / 把“我”（第1个音节）读本来的第三声（↘↗），不要变调，只之前不要停顿。",laptop,record,,"[{""index"":0,""say_tone"":3}]",NOSANDHI
+150,E-NEUFULL-004,1,E,tone_pair,tonePair,房子,fáng zǐ,fang2 zi5,2 3,↗ ↘↗,house,"Say 子 (syllable 2) with a full zǐ tone (↘↗, stressed) instead of the light neutral tone. / 把“子”（第2个音节）读成完整的 zǐ（↘↗），不要读轻声。",laptop,record,,"[{""index"":1,""say_tone"":3}]",NEUFULL
+151,E-SEG-004,1,E,single_syllable,syllable,审,sěn,shen3,3,↘↗,examine,"Say 审 as sěn instead of shěn. Only for speakers who can make this substitution naturally (for example, speakers who merge sh and s at home); skip it otherwise. / 把“审”读成 sěn，不读 shěn。仅限自然就能这样读的说话人（例如在家里 sh 和 s 不分的说话人），否则请跳过。",laptop,record,,"[{""index"":0,""say_initial"":""s""}]",SEG
+152,E-NEUFULL-016,1,E,neutral,word,走吧,zǒu bā,zou3 ba5,3 1,↘↗ →,let's go,"Say 吧 (syllable 2) with a full bā tone (→, stressed) instead of the light neutral tone. / 把“吧”（第2个音节）读成完整的 bā（→），不要读轻声。",laptop,record,,"[{""index"":1,""say_tone"":1}]",NEUFULL
+153,E-NOSANDHI-005,1,E,sandhi_33,word,水果,shuǐ guǒ,shui3 guo3,3 3,↘↗ ↘↗,fruit,"Say 水 (syllable 1) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 果. / 把“水”（第1个音节）读本来的第三声（↘↗），不要变调，果之前不要停顿。",laptop,record,,"[{""index"":0,""say_tone"":3}]",NOSANDHI
+154,E-NEUFULL-006,1,E,tone_pair,tonePair,儿子,ér zǐ,er2 zi5,2 3,↗ ↘↗,son,"Say 子 (syllable 2) with a full zǐ tone (↘↗, stressed) instead of the light neutral tone. / 把“子”（第2个音节）读成完整的 zǐ（↘↗），不要读轻声。",laptop,record,,"[{""index"":1,""say_tone"":3}]",NEUFULL
+155,E-SEG-009,1,E,minimal_pair,word,驴,lú,lv2,2,↗,donkey,"Say 驴 as lú instead of lǘ. Only for speakers who can make this substitution naturally (for example, speakers who say ü as u at home); skip it otherwise. / 把“驴”读成 lú，不读 lǘ。仅限自然就能这样读的说话人（例如在家里把 ü 读成 u 的说话人），否则请跳过。",laptop,record,,"[{""index"":0,""say_final"":""u""}]",SEG
+156,E-SEG-010,1,E,short_sentence,phrase,这个不打折吗？,zè ge bù dǎ zhé ma,zhe4 ge5 bu4 da3 zhe2 ma5,4 5 4 3 2 5,↘ · ↘ ↘↗ ↗ ·,Isn't this on sale?,"Say 这 (syllable 1) as zè instead of zhè. Only for speakers who can make this substitution naturally (for example, speakers who merge zh and z at home); skip it otherwise. / 把“这”（第1个音节）读成 zè，不读 zhè。仅限自然就能这样读的说话人（例如在家里 zh 和 z 不分的说话人），否则请跳过。",laptop,record,,"[{""index"":0,""say_initial"":""z""}]",SEG
+157,E-T14-026,1,E,minimal_pair,word,苏,sù,su1,4,↘,Jiangsu; surname Su,"Say 苏 as sù (↘), not sū. / 把“苏”读成 sù（↘），不要读成 sū。",laptop,record,,"[{""index"":0,""say_tone"":4}]",T14
+158,E-NEUFULL-012,1,E,tone_pair,tonePair,豆腐,dòu fǔ,dou4 fu5,4 3,↘ ↘↗,tofu,"Say 腐 (syllable 2) with a full fǔ tone (↘↗, stressed) instead of the light neutral tone. / 把“腐”（第2个音节）读成完整的 fǔ（↘↗），不要读轻声。",laptop,record,,"[{""index"":1,""say_tone"":3}]",NEUFULL
+159,E-T14-008,1,E,single_syllable,syllable,像,xiāng,xiang4,1,→,resemble,"Say 像 as xiāng (→), not xiàng. / 把“像”读成 xiāng（→），不要读成 xiàng。",laptop,record,,"[{""index"":0,""say_tone"":1}]",T14
+160,E-NEUFULL-022,1,E,neutral,word,孩子,hái zǐ,hai2 zi5,2 3,↗ ↘↗,child,"Say 子 (syllable 2) with a full zǐ tone (↘↗, stressed) instead of the light neutral tone. / 把“子”（第2个音节）读成完整的 zǐ（↘↗），不要读轻声。",laptop,record,,"[{""index"":1,""say_tone"":3}]",NEUFULL
+161,E-T14-028,1,E,minimal_pair,word,路,lū,lu4,1,→,road,"Say 路 as lū (→), not lù. / 把“路”读成 lū（→），不要读成 lù。",laptop,record,,"[{""index"":0,""say_tone"":1}]",T14
+162,E-T23-002,1,E,single_syllable,syllable,谈,tǎn,tan2,3,↘↗,talk,"Say 谈 as tǎn (↘↗), not tán. / 把“谈”读成 tǎn（↘↗），不要读成 tán。",laptop,record,,"[{""index"":0,""say_tone"":3}]",T23
+163,E-T14-034,1,E,short_sentence,phrase,我跟朋友不常见面。,wǒ gēn péng you bù cháng jiàn miān,wo3 gen1 peng2 you5 bu4 chang2 jian4 mian4,3 1 2 5 4 2 4 1,↘↗ → ↗ · ↘ ↗ ↘ →,I don't often see my friends.,"Say 面 (syllable 8) as miān (→), not miàn. / 把“面”（第8个音节）读成 miān（→），不要读成 miàn。",laptop,record,,"[{""index"":7,""say_tone"":1}]",T14
+164,E-T23-042,1,E,yi_bu,word,不来,bù lǎi,bu4 lai2,4 3,↘ ↘↗,not come,"Say 来 (syllable 2) as lǎi (↘↗), not lái. / 把“来”（第2个音节）读成 lǎi（↘↗），不要读成 lái。",laptop,record,,"[{""index"":1,""say_tone"":3}]",T23
+165,E-T23-066,1,E,short_sentence,phrase,我不买了，谢谢。,wó bù mǎi le xiè xie,wo3 bu4 mai3 le5 xie4 xie5,2 4 3 5 4 5,↗ ↘ ↘↗ · ↘ ·,"I'm not buying it, thanks.","Say 我 (syllable 1) as wó (↗), not wǒ. / 把“我”（第1个音节）读成 wó（↗），不要读成 wǒ。",laptop,record,,"[{""index"":0,""say_tone"":2}]",T23
+166,E-T23-004,1,E,single_syllable,syllable,啥,shǎ,sha2,3,↘↗,what (colloquial),"Say 啥 as shǎ (↘↗), not shá. / 把“啥”读成 shǎ（↘↗），不要读成 shá。",laptop,record,,"[{""index"":0,""say_tone"":3}]",T23
+167,E-T14-015,1,E,tone_pair,tonePair,面条,miān tiáo,mian4 tiao2,1 2,→ ↗,noodles,"Say 面 (syllable 1) as miān (→), not miàn. / 把“面”（第1个音节）读成 miān（→），不要读成 miàn。",laptop,record,,"[{""index"":0,""say_tone"":1}]",T14
+168,E-T23-029,1,E,sandhi_33,word,老板,lǎo bán,lao3 ban3,2 2,↗ ↗,boss,"Say 板 (syllable 2) as bán (↗), not bǎn. The syllable before it (老) may stay rising or go low, as is natural. / 把“板”（第2个音节）读成 bán（↗），不要读成 bǎn。前一个音节“老”读升调或低调都可以，按你自然的读法。",laptop,record,,"[{""index"":1,""say_tone"":2}]",T23
+169,E-T23-053,1,E,minimal_pair,word,你,ní,ni3,2,↗,you,"Say 你 as ní (↗), not nǐ. / 把“你”读成 ní（↗），不要读成 nǐ。",laptop,record,,"[{""index"":0,""say_tone"":2}]",T23
+170,E-T23-070,1,E,short_sentence,phrase,出门带把伞吧。,chū měn dài bǎ sǎn ba,chu1 men2 dai4 ba3 san3 ba5,1 3 4 2 3 5,→ ↘↗ ↘ ↗ ↘↗ ·,Take an umbrella when you go out.,"Say 门 (syllable 2) as měn (↘↗), not mén. / 把“门”（第2个音节）读成 měn（↘↗），不要读成 mén。",laptop,record,,"[{""index"":1,""say_tone"":3}]",T23
+171,E-T4SHORT-015,1,E,yi_bu,word,去不去,qù bu qù,qu4 bu5 qu4,4 5 4,↘ · ↘,go or not,"Say 去 (syllable 3) in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“去”（第3个音节）读第四声，但降得浅、降得短，不要一降到底。",laptop,record,,"[{""index"":2,""say_tone"":4,""shallow"":true}]",T4SHORT
+172,E-T23-019,1,E,tone_pair,tonePair,毛衣,mǎo yī,mao2 yi1,3 1,↘↗ →,sweater,"Say 毛 (syllable 1) as mǎo (↘↗), not máo. / 把“毛”（第1个音节）读成 mǎo（↘↗），不要读成 máo。",laptop,record,,"[{""index"":0,""say_tone"":3}]",T23
+173,E-T23-008,1,E,single_syllable,syllable,咬,yáo,yao3,2,↗,bite,"Say 咬 as yáo (↗), not yǎo. / 把“咬”读成 yáo（↗），不要读成 yǎo。",laptop,record,,"[{""index"":0,""say_tone"":2}]",T23
+174,E-NEUFULL-028,1,E,neutral,word,弟弟,dì dì,di4 di5,4 4,↘ ↘,younger brother,"Say 弟 (syllable 2) with a full dì tone (↘, stressed) instead of the light neutral tone. / 把“弟”（第2个音节）读成完整的 dì（↘），不要读轻声。",laptop,record,,"[{""index"":1,""say_tone"":4}]",NEUFULL
+175,E-T23-074,1,E,short_sentence,phrase,你想带朋友来吗？,nǐ xiǎng dài péng you lǎi ma,ni3 xiang3 dai4 peng2 you5 lai2 ma5,2 3 4 2 5 3 5,↗ ↘↗ ↘ ↗ · ↘↗ ·,Do you want to bring a friend?,"Say 来 (syllable 6) as lǎi (↘↗), not lái. / 把“来”（第6个音节）读成 lǎi（↘↗），不要读成 lái。",laptop,record,,"[{""index"":5,""say_tone"":3}]",T23
+176,E-T4SHORT-007,1,E,tone_pair,tonePair,说话,shuō huà,shuo1 hua4,1 4,→ ↘,speak,"Say 话 (syllable 2) in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“话”（第2个音节）读第四声，但降得浅、降得短，不要一降到底。",laptop,record,,"[{""index"":1,""say_tone"":4,""shallow"":true}]",T4SHORT
+177,E-T23-055,1,E,minimal_pair,word,男,nǎn,nan2,3,↘↗,male,"Say 男 as nǎn (↘↗), not nán. / 把“男”读成 nǎn（↘↗），不要读成 nán。",laptop,record,,"[{""index"":0,""say_tone"":3}]",T23
+178,E-NEUFULL-032,1,E,neutral,word,石头,shí tóu,shi2 tou5,2 2,↗ ↗,stone,"Say 头 (syllable 2) with a full tóu tone (↗, stressed) instead of the light neutral tone. / 把“头”（第2个音节）读成完整的 tóu（↗），不要读轻声。",laptop,record,,"[{""index"":1,""say_tone"":2}]",NEUFULL
+179,E-T4SHORT-021,1,E,short_sentence,phrase,我想点一碗牛肉面。,wǒ xiǎng diǎn yī wǎn niú ròu miàn,wo3 xiang3 dian3 yi1 wan3 niu2 rou4 mian4,3 2 3 4 3 2 4 4,↘↗ ↗ ↘↗ ↘ ↘↗ ↗ ↘ ↘,I'd like to order a bowl of beef noodles.,"Say 面 (syllable 8) in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“面”（第8个音节）读第四声，但降得浅、降得短，不要一降到底。",laptop,record,,"[{""index"":7,""say_tone"":4,""shallow"":true}]",T4SHORT
+180,E-NOSANDHI-034,1,E,medium_sentence,sentence,考试以前，你一定要早点睡觉，别太晚。,kǎo shì yǐ qián nǐ yī dìng yào zǎo diǎn shuì jiào bié tài wǎn,kao3 shi4 yi3 qian2 ni3 yi1 ding4 yao4 zao3 dian3 shui4 jiao4 bie2 tai4 wan3,3 4 3 2 3 2 4 4 3 3 4 4 2 4 3,↘↗ ↘ ↘↗ ↗ ↘↗ ↗ ↘ ↘ ↘↗ ↘↗ ↘ ↘ ↗ ↘ ↘↗,"Before the exam, be sure to go to bed early and not too late.","Say 早 (syllable 9) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 点. / 把“早”（第9个音节）读本来的第三声（↘↗），不要变调，点之前不要停顿。",laptop,record,,"[{""index"":8,""say_tone"":3}]",NOSANDHI
+181,E-T23-035,1,E,sandhi_33,word,采访,cǎi fáng,cai3 fang3,2 2,↗ ↗,interview,"Say 访 (syllable 2) as fáng (↗), not fǎng. The syllable before it (采) may stay rising or go low, as is natural. / 把“访”（第2个音节）读成 fáng（↗），不要读成 fǎng。前一个音节“采”读升调或低调都可以，按你自然的读法。",laptop,record,,"[{""index"":1,""say_tone"":2}]",T23
+182,E-T23-059,1,E,minimal_pair,word,女,nǘ,nv3,2,↗,female,"Say 女 as nǘ (↗), not nǚ. / 把“女”读成 nǘ（↗），不要读成 nǚ。",laptop,record,,"[{""index"":0,""say_tone"":2}]",T23
+183,E-T4SHORT-025,1,E,short_sentence,phrase,我不想开会。,wǒ bù xiǎng kāi huì,wo3 bu4 xiang3 kai1 hui4,3 4 3 1 4,↘↗ ↘ ↘↗ → ↘,I don't want to have a meeting.,"Say 会 (syllable 5) in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“会”（第5个音节）读第四声，但降得浅、降得短，不要一降到底。",laptop,record,,"[{""index"":4,""say_tone"":4,""shallow"":true}]",T4SHORT
+184,E-T4SHORT-004,1,E,single_syllable,syllable,过,guò,guo4,4,↘,pass,"Say 过 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“过”读第四声，但降得浅、降得短，不要一降到底。",laptop,record,,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT
+185,E-T4SHORT-011,1,E,tone_pair,tonePair,现在,xiàn zài,xian4 zai4,4 4,↘ ↘,now,"Say 在 (syllable 2) in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“在”（第2个音节）读第四声，但降得浅、降得短，不要一降到底。",laptop,record,,"[{""index"":1,""say_tone"":4,""shallow"":true}]",T4SHORT
+186,E-TONE-014,1,E,yi_bu,word,一天,yī tián,yi1 tian1,4 2,↘ ↗,one day,"Say 天 (syllable 2) as tián (↗), not tiān. / 把“天”（第2个音节）读成 tián（↗），不要读成 tiān。",laptop,record,,"[{""index"":1,""say_tone"":2}]",TONE
+187,E-T23-037,1,E,sandhi_33,phrase,我可以,wǒ kě yí,wo3 ke3 yi3,3 2 2,↘↗ ↗ ↗,I may,"Say 以 (syllable 3) as yí (↗), not yǐ. The syllable before it (可) may stay rising or go low, as is natural. / 把“以”（第3个音节）读成 yí（↗），不要读成 yǐ。前一个音节“可”读升调或低调都可以，按你自然的读法。",laptop,record,,"[{""index"":2,""say_tone"":2}]",T23
+188,E-TONE-024,1,E,short_sentence,phrase,孩子们都在爷爷家。,hái zi men dōu zài yē ye jiā,hai2 zi5 men5 dou1 zai4 ye2 ye5 jia1,2 5 5 1 4 1 5 1,↗ · · → ↘ → · →,The kids are all at grandpa's house.,"Say 爷 (syllable 6) as yē (→), not yé. / 把“爷”（第6个音节）读成 yē（→），不要读成 yé。",laptop,record,,"[{""index"":5,""say_tone"":1}]",TONE
+189,E-SEG-006,1,E,minimal_pair,word,纸,zǐ,zhi3,3,↘↗,paper,"Say 纸 as zǐ instead of zhǐ. Only for speakers who can make this substitution naturally (for example, speakers who merge zh and z at home); skip it otherwise. / 把“纸”读成 zǐ，不读 zhǐ。仅限自然就能这样读的说话人（例如在家里 zh 和 z 不分的说话人），否则请跳过。",phone,record,,"[{""index"":0,""say_initial"":""z""}]",SEG
+190,E-SEG-005,1,E,yi_bu,word,是不是,shì bu sì,shi4 bu5 shi4,4 5 4,↘ · ↘,is it or not,"Say 是 (syllable 3) as sì instead of shì. Only for speakers who can make this substitution naturally (for example, speakers who merge sh and s at home); skip it otherwise. / 把“是”（第3个音节）读成 sì，不读 shì。仅限自然就能这样读的说话人（例如在家里 sh 和 s 不分的说话人），否则请跳过。",phone,record,,"[{""index"":2,""say_initial"":""s""}]",SEG
+191,E-NOSANDHI-018,1,E,short_sentence,phrase,我可以试试吗？,wǒ kě yǐ shì shi ma,wo3 ke3 yi3 shi4 shi5 ma5,3 3 3 4 5 5,↘↗ ↘↗ ↘↗ ↘ · ·,May I try it on?,"Say 可 (syllable 2) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 以. / 把“可”（第2个音节）读本来的第三声（↘↗），不要变调，以之前不要停顿。",phone,record,,"[{""index"":1,""say_tone"":3}]",NOSANDHI
+192,E-T14-001,1,E,single_syllable,syllable,必,bī,bi4,1,→,must,"Say 必 as bī (→), not bì. / 把“必”读成 bī（→），不要读成 bì。",phone,record,,"[{""index"":0,""say_tone"":1}]",T14
+193,E-NOSANDHI-026,1,E,short_sentence,phrase,你哪里不舒服？,nǐ nǎ lǐ bù shū fu,ni3 na3 li3 bu4 shu1 fu5,3 3 3 4 1 5,↘↗ ↘↗ ↘↗ ↘ → ·,Where do you feel unwell?,"Say 哪 (syllable 2) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 里. / 把“哪”（第2个音节）读本来的第三声（↘↗），不要变调，里之前不要停顿。",phone,record,,"[{""index"":1,""say_tone"":3}]",NOSANDHI
+194,E-NEUFULL-009,1,E,tone_pair,tonePair,尾巴,wěi bā,wei3 ba5,3 1,↘↗ →,tail,"Say 巴 (syllable 2) with a full bā tone (→, stressed) instead of the light neutral tone. / 把“巴”（第2个音节）读成完整的 bā（→），不要读轻声。",phone,record,,"[{""index"":1,""say_tone"":1}]",NEUFULL
+195,E-NEUFULL-017,1,E,neutral,word,好的,hǎo dè,hao3 de5,3 4,↘↗ ↘,okay,"Say 的 (syllable 2) with a full dè tone (↘, stressed) instead of the light neutral tone. / 把“的”（第2个音节）读成完整的 dè（↘），不要读轻声。",phone,record,,"[{""index"":1,""say_tone"":4}]",NEUFULL
+196,E-T14-003,1,E,single_syllable,syllable,欢,huàn,huan1,4,↘,joyful,"Say 欢 as huàn (↘), not huān. / 把“欢”读成 huàn（↘），不要读成 huān。",phone,record,,"[{""index"":0,""say_tone"":4}]",T14
+197,E-NOSANDHI-008,1,E,sandhi_33,word,展览,zhǎn lǎn,zhan3 lan3,3 3,↘↗ ↘↗,exhibition,"Say 展 (syllable 1) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 览. / 把“展”（第1个音节）读本来的第三声（↘↗），不要变调，览之前不要停顿。",phone,record,,"[{""index"":0,""say_tone"":3}]",NOSANDHI
+198,E-T14-022,1,E,yi_bu,word,不用,bù yōng,bu4 yong4,2 1,↗ →,no need,"Say 用 (syllable 2) as yōng (→), not yòng. / 把“用”（第2个音节）读成 yōng（→），不要读成 yòng。",phone,record,,"[{""index"":1,""say_tone"":1}]",T14
+199,E-NOSANDHI-033,1,E,medium_sentence,sentence,你有没有兄弟姐妹？我是家里的独生子。,nǐ yǒu méi yǒu xiōng dì jiě mèi wǒ shì jiā lǐ de dú shēng zǐ,ni3 you3 mei2 you3 xiong1 di4 jie3 mei4 wo3 shi4 jia1 li3 de5 du2 sheng1 zi3,3 3 2 3 1 4 3 4 3 4 1 3 5 2 1 3,↘↗ ↘↗ ↗ ↘↗ → ↘ ↘↗ ↘ ↘↗ ↘ → ↘↗ · ↗ → ↘↗,Do you have any siblings? I'm an only son.,"Say 你 (syllable 1) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 有. / 把“你”（第1个音节）读本来的第三声（↘↗），不要变调，有之前不要停顿。",phone,record,,"[{""index"":0,""say_tone"":3}]",NOSANDHI
+200,E-T14-033,1,E,short_sentence,phrase,有没有大一点的？,yǒu méi yǒu dā yī diǎn de,you3 mei2 you3 da4 yi1 dian3 de5,3 2 3 1 4 3 5,↘↗ ↗ ↘↗ → ↘ ↘↗ ·,Do you have a bigger one?,"Say 大 (syllable 4) as dā (→), not dà. / 把“大”（第4个音节）读成 dā（→），不要读成 dà。",phone,record,,"[{""index"":3,""say_tone"":1}]",T14
+201,E-NOSANDHI-003,1,E,tone_pair,tonePair,保险,bǎo xiǎn,bao3 xian3,3 3,↘↗ ↘↗,insurance,"Say 保 (syllable 1) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 险. / 把“保”（第1个音节）读本来的第三声（↘↗），不要变调，险之前不要停顿。",phone,record,,"[{""index"":0,""say_tone"":3}]",NOSANDHI
+202,E-T14-010,1,E,tone_pair,tonePair,商店,shāng diān,shang1 dian4,1 1,→ →,shop,"Say 店 (syllable 2) as diān (→), not diàn. / 把“店”（第2个音节）读成 diān（→），不要读成 diàn。",phone,record,,"[{""index"":1,""say_tone"":1}]",T14
+203,E-NOSANDHI-014,1,E,sandhi_33,phrase,买水果,mǎi shuǐ guǒ,mai3 shui3 guo3,3 3 3,↘↗ ↘↗ ↘↗,buy fruit,"Say 水 (syllable 2) with its own third tone (↘↗); do not apply the sandhi change, and do not pause before 果. / 把“水”（第2个音节）读本来的第三声（↘↗），不要变调，果之前不要停顿。",phone,record,,"[{""index"":1,""say_tone"":3}]",NOSANDHI
+204,E-T23-050,1,E,minimal_pair,word,草,cáo,cao3,2,↗,grass,"Say 草 as cáo (↗), not cǎo. / 把“草”读成 cáo（↗），不要读成 cǎo。",phone,record,,"[{""index"":0,""say_tone"":2}]",T23
+205,E-T23-063,1,E,short_sentence,phrase,服务员，买单。,fǔ wù yuán mǎi dān,fu2 wu4 yuan2 mai3 dan1,3 4 2 3 1,↘↗ ↘ ↗ ↘↗ →,"Waiter, the bill please.","Say 服 (syllable 1) as fǔ (↘↗), not fú. / 把“服”（第1个音节）读成 fǔ（↘↗），不要读成 fú。",phone,record,,"[{""index"":0,""say_tone"":3}]",T23
+206,E-NEUFULL-023,1,E,neutral,word,盘子,pán zǐ,pan2 zi5,2 3,↗ ↘↗,plate,"Say 子 (syllable 2) with a full zǐ tone (↘↗, stressed) instead of the light neutral tone. / 把“子”（第2个音节）读成完整的 zǐ（↘↗），不要读轻声。",phone,record,,"[{""index"":1,""say_tone"":3}]",NEUFULL
+207,E-T23-003,1,E,single_syllable,syllable,坦,tán,tan3,2,↗,frank,"Say 坦 as tán (↗), not tǎn. / 把“坦”读成 tán（↗），不要读成 tǎn。",phone,record,,"[{""index"":0,""say_tone"":2}]",T23
+208,E-T14-012,1,E,tone_pair,tonePair,今年,jìn nián,jin1 nian2,4 2,↘ ↗,this year,"Say 今 (syllable 1) as jìn (↘), not jīn. / 把“今”（第1个音节）读成 jìn（↘），不要读成 jīn。",phone,record,,"[{""index"":0,""say_tone"":4}]",T14
+209,E-T23-052,1,E,minimal_pair,word,惨,cán,can3,2,↗,miserable,"Say 惨 as cán (↗), not cǎn. / 把“惨”读成 cán（↗），不要读成 cǎn。",phone,record,,"[{""index"":0,""say_tone"":2}]",T23
+210,E-NEUFULL-025,1,E,neutral,word,你们,nǐ mén,ni3 men5,3 2,↘↗ ↗,you (plural),"Say 们 (syllable 2) with a full mén tone (↗, stressed) instead of the light neutral tone. / 把“们”（第2个音节）读成完整的 mén（↗），不要读轻声。",phone,record,,"[{""index"":1,""say_tone"":2}]",NEUFULL
+211,E-T23-047,1,E,erhua,word,聊天儿,liǎo tiānr,liao2 tian1,3 1,↘↗ →,chat,"Say 聊 (syllable 1) as liǎo (↘↗), not liáo. / 把“聊”（第1个音节）读成 liǎo（↘↗），不要读成 liáo。",phone,record,,"[{""index"":0,""say_tone"":3}]",T23
+212,E-T23-069,1,E,short_sentence,phrase,走路要一刻钟吗？,zóu lù yào yī kè zhōng ma,zou3 lu4 yao4 yi1 ke4 zhong1 ma5,2 4 4 2 4 1 5,↗ ↘ ↘ ↗ ↘ → ·,Does walking take a quarter of an hour?,"Say 走 (syllable 1) as zóu (↗), not zǒu. / 把“走”（第1个音节）读成 zóu（↗），不要读成 zǒu。",phone,record,,"[{""index"":0,""say_tone"":2}]",T23
+213,E-T23-018,1,E,tone_pair,tonePair,国家,guǒ jiā,guo2 jia1,3 1,↘↗ →,country,"Say 国 (syllable 1) as guǒ (↘↗), not guó. / 把“国”（第1个音节）读成 guǒ（↘↗），不要读成 guó。",phone,record,,"[{""index"":0,""say_tone"":3}]",T23
+214,E-T23-005,1,E,single_syllable,syllable,采,cái,cai3,2,↗,pick,"Say 采 as cái (↗), not cǎi. / 把“采”读成 cái（↗），不要读成 cǎi。",phone,record,,"[{""index"":0,""say_tone"":2}]",T23
+215,E-T23-054,1,E,minimal_pair,word,里,lí,li3,2,↗,inside,"Say 里 as lí (↗), not lǐ. / 把“里”读成 lí（↗），不要读成 lǐ。",phone,record,,"[{""index"":0,""say_tone"":2}]",T23
+216,E-T23-034,1,E,sandhi_33,word,友好,yǒu háo,you3 hao3,2 2,↗ ↗,friendly,"Say 好 (syllable 2) as háo (↗), not hǎo. The syllable before it (友) may stay rising or go low, as is natural. / 把“好”（第2个音节）读成 háo（↗），不要读成 hǎo。前一个音节“友”读升调或低调都可以，按你自然的读法。",phone,record,,"[{""index"":1,""say_tone"":2}]",T23
+217,E-T23-075,1,E,short_sentence,phrase,我今天不舒服。,wó jīn tiān bù shū fu,wo3 jin1 tian1 bu4 shu1 fu5,2 1 1 4 1 5,↗ → → ↘ → ·,I don't feel well today.,"Say 我 (syllable 1) as wó (↗), not wǒ. / 把“我”（第1个音节）读成 wó（↗），不要读成 wǒ。",phone,record,,"[{""index"":0,""say_tone"":2}]",T23
+218,E-T23-011,1,E,single_syllable,syllable,迷,mǐ,mi2,3,↘↗,lost,"Say 迷 as mǐ (↘↗), not mí. / 把“迷”读成 mǐ（↘↗），不要读成 mí。",phone,record,,"[{""index"":0,""say_tone"":3}]",T23
+219,E-T4SHORT-008,1,E,tone_pair,tonePair,开会,kāi huì,kai1 hui4,1 4,→ ↘,have a meeting,"Say 会 (syllable 2) in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“会”（第2个音节）读第四声，但降得浅、降得短，不要一降到底。",phone,record,,"[{""index"":1,""say_tone"":4,""shallow"":true}]",T4SHORT
+220,E-T4SHORT-003,1,E,single_syllable,syllable,破,pò,po4,4,↘,broken,"Say 破 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“破”读第四声，但降得浅、降得短，不要一降到底。",phone,record,,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT
+221,E-TONE-013,1,E,yi_bu,word,第一,dì yí,di4 yi1,4 2,↘ ↗,first,"Say 一 (syllable 2) as yí (↗), not yī. / 把“一”（第2个音节）读成 yí（↗），不要读成 yī。",phone,record,,"[{""index"":1,""say_tone"":2}]",TONE
+222,E-T4SHORT-010,1,E,tone_pair,tonePair,比赛,bǐ sài,bi3 sai4,3 4,↘↗ ↘,match,"Say 赛 (syllable 2) in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“赛”（第2个音节）读第四声，但降得浅、降得短，不要一降到底。",phone,record,,"[{""index"":1,""say_tone"":4,""shallow"":true}]",T4SHORT
+223,E-NEUFULL-033,1,E,neutral,word,时候,shí hòu,shi2 hou5,2 4,↗ ↘,time; moment,"Say 候 (syllable 2) with a full hòu tone (↘, stressed) instead of the light neutral tone. / 把“候”（第2个音节）读成完整的 hòu（↘），不要读轻声。",phone,record,,"[{""index"":1,""say_tone"":4}]",NEUFULL
+224,E-TONE-021,1,E,short_sentence,phrase,请问可以打包吗？,qìng wèn kě yǐ dǎ bāo ma,qing3 wen4 ke3 yi3 da3 bao1 ma5,4 4 2 3 3 1 5,↘ ↘ ↗ ↘↗ ↘↗ → ·,"Excuse me, can I get this to go?","Say 请 (syllable 1) as qìng (↘), not qǐng. / 把“请”（第1个音节）读成 qìng（↘），不要读成 qǐng。",phone,record,,"[{""index"":0,""say_tone"":4}]",TONE
+225,E-T23-062,1,E,minimal_pair,word,湖,hǔ,hu2,3,↘↗,lake,"Say 湖 as hǔ (↘↗), not hú. / 把“湖”读成 hǔ（↘↗），不要读成 hú。",phone,record,,"[{""index"":0,""say_tone"":3}]",T23
+226,E-T4SHORT-005,1,E,single_syllable,syllable,这,zhè,zhe4,4,↘,this,"Say 这 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“这”读第四声，但降得浅、降得短，不要一降到底。",phone,record,,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT
+227,E-T4SHORT-012,1,E,tone_pair,tonePair,运动,yùn dòng,yun4 dong4,4 4,↘ ↘,exercise,"Say 动 (syllable 2) in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“动”（第2个音节）读第四声，但降得浅、降得短，不要一降到底。",phone,record,,"[{""index"":1,""say_tone"":4,""shallow"":true}]",T4SHORT
+228,E-TONE-023,1,E,short_sentence,phrase,春天来了，花都开了。,chūn tiān lái le huǎ dōu kāi le,chun1 tian1 lai2 le5 hua1 dou1 kai1 le5,1 1 2 5 3 1 1 5,→ → ↗ · ↘↗ → → ·,"Spring has come, and the flowers are all in bloom.","Say 花 (syllable 5) as huǎ (↘↗), not huā. / 把“花”（第5个音节）读成 huǎ（↘↗），不要读成 huā。",phone,record,,"[{""index"":4,""say_tone"":3}]",TONE
+229,E-NEUFULL-037,1,E,neutral,word,眼睛,yǎn jīng,yan3 jing5,3 1,↘↗ →,eye,"Say 睛 (syllable 2) with a full jīng tone (→, stressed) instead of the light neutral tone. / 把“睛”（第2个音节）读成完整的 jīng（→），不要读轻声。",phone,record,,"[{""index"":1,""say_tone"":1}]",NEUFULL
+230,E-T4SHORT-019,1,E,minimal_pair,word,四,sì,si4,4,↘,four,"Say 四 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“四”读第四声，但降得浅、降得短，不要一降到底。",phone,record,,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT
+231,E-TONE-001,1,E,single_syllable,syllable,劳,lāo,lao2,1,→,labor,"Say 劳 as lāo (→), not láo. / 把“劳”读成 lāo（→），不要读成 láo。",phone,record,,"[{""index"":0,""say_tone"":1}]",TONE
+232,E-TONE-010,1,E,tone_pair,tonePair,火车,huō chē,huo3 che1,1 1,→ →,train,"Say 火 (syllable 1) as huō (→), not huǒ. / 把“火”（第1个音节）读成 huō（→），不要读成 huǒ。",phone,record,,"[{""index"":0,""say_tone"":1}]",TONE
