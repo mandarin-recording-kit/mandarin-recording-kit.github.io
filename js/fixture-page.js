@@ -5,7 +5,7 @@ import { micProblems, showProblems } from "./features.js";
 import { Capture, meterDb } from "./capture.js";
 import { encodeWav } from "./wav.js";
 import { takeStats, fmtDb, CLIP_DBFS } from "./levels.js";
-import { appliedConstraints } from "./manifest.js";
+import { appliedConstraints, captureFields } from "./manifest.js";
 import { buildSessionZip } from "./export.js";
 import { browserSummary } from "./browser.js";
 import {
@@ -14,6 +14,7 @@ import {
   FIXTURE_TARGET_DBFS, FIXTURE_TARGET_LOW_DBFS, FIXTURE_TARGET_HIGH_DBFS,
 } from "./fixture.js";
 import { TOOL_VERSION } from "./version.js";
+import { watchCapture, warmupBanner, refreshWarmup, micLine, versionLine } from "./capture-status.js";
 
 const root = document.getElementById("app");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -78,6 +79,7 @@ async function main() {
     h("label", { class: "check" }, consent, "I agree that this page asks for the microphone."),
     h("div", { class: "row" }, [start]),
     errors,
+    versionLine(),
   );
 
   start.addEventListener("click", async () => {
@@ -108,13 +110,35 @@ function runFixture(capture, deviceKind, deviceModel) {
   };
   const slider = h("input", { type: "range", id: "level", min: "0.01", max: "1", step: "0.01", value: "0.1", "aria-label": "tone loudness" });
   const toneBtn = h("button", {}, PLAY_LABEL);
-  const runBtn = h("button", { class: "primary" }, "Run the three steps");
+  const runBtn = h("button", { class: "primary", disabled: true }, "Run the three steps");
   const exportBtn = h("button", { disabled: true }, "Export the zip");
   const status = h("div", { class: "banner", role: "status" }, "Press the tone button, then raise the system volume slowly until the meter peak reaches the -12 dBFS tick, inside the shaded band. If it is loud, lower the system volume or drag the slider left; if the meter bar turns red it is too loud.");
   const results = h("div");
+  const warmSlot = h("div");
+  const micSlot = h("div");
+  let warm = capture.warmup(); // the warm-up gate as of the last tick
+  let seenRevision = capture.revision;
+  let warmEl = null;
   let tone = null;
   let recorded = null;
   let busy = false; // set before any await, so a second click cannot start a second tone or run
+
+  // Redraws the countdown, the microphone line and the Run button from the gate. The tone button needs no gate.
+  const syncCapture = () => {
+    warmEl = warmupBanner(warm, capture, (e) => setStatus(e.message, "error"));
+    clear(warmSlot);
+    if (warmEl) warmSlot.append(warmEl);
+    clear(micSlot);
+    micSlot.append(micLine(capture, { disabled: busy, onSwitched: syncCapture, onError: (e) => setStatus(e.message, "error") }));
+    runBtn.disabled = busy || !warm.ready;
+  };
+  watchCapture(capture, new AbortController().signal, (w) => {
+    const changed = w.ready !== warm.ready || w.stalled !== warm.stalled || capture.revision !== seenRevision;
+    warm = w;
+    seenRevision = capture.revision;
+    if (changed) syncCapture();
+    else if (warmEl) refreshWarmup(warmEl, w);
+  });
 
   const base = () => Number(slider.value);
   const setStatus = (text, kind = "") => {
@@ -152,9 +176,10 @@ function runFixture(capture, deviceKind, deviceModel) {
   });
 
   runBtn.addEventListener("click", async () => {
-    if (busy) return;
+    if (busy || !capture.warmup().ready) return;
     busy = true;
     for (const b of [runBtn, toneBtn, exportBtn]) b.disabled = true;
+    syncCapture();
     slider.disabled = true;
     clear(results);
     recorded = [];
@@ -170,6 +195,7 @@ function runFixture(capture, deviceKind, deviceModel) {
         await sleep(FIXTURE_SECONDS * 1000);
         const r = await capture.stop();
         await t.stop();
+        if (r.eventsInTake.length) throw new Error(`the microphone changed during step ${i + 1} (${r.eventsInTake[0].cause}). Wait for the countdown, then run the three steps again`);
         recorded.push({ r, startedAt });
         await sleep(300);
       }
@@ -178,9 +204,9 @@ function runFixture(capture, deviceKind, deviceModel) {
       setStatus(`The fixture failed: ${e.message}`, "error");
     } finally {
       slider.disabled = false;
-      runBtn.disabled = false;
       toneBtn.disabled = false;
       busy = false;
+      syncCapture();
     }
   });
 
@@ -190,8 +216,11 @@ function runFixture(capture, deviceKind, deviceModel) {
     const clipped = evals.filter((e) => e.clipped).map((e) => e.step);
     const aim = `${TARGET_LOW_DBFS} to ${TARGET_HIGH_DBFS} dBFS`;
     let verdict;
+    const wrongSpeed = evals.find((e) => e.freqReason);
     if (clipped.length) {
       verdict = `FAIL: step ${clipped.join(" and ")} clipped (the peak reached the top of the meter), so the steps cannot be compared. Lower the system volume or drag the slider left until the peak sits at the ${TARGET_DBFS} dBFS tick, then run again.`;
+    } else if (wrongSpeed) {
+      verdict = `FAIL: step ${wrongSpeed.step}: ${wrongSpeed.freqReason}. Do not use this browser session for recording. Reload the page, wait for the countdown, and run again.`;
     } else if (allPass) {
       verdict = `PASS: the steps differ as expected, within ${FIXTURE_TOLERANCE_DB} dB. No automatic gain control seen.`;
       if (step1OutsideTarget(evals)) verdict += ` Note: step 1's tone peaked at ${fmtDb(evals[0].tonePeakDbfs, 1)} dBFS, outside the aim of ${aim}; a run on the aim is better evidence.`;
@@ -208,7 +237,7 @@ function runFixture(capture, deviceKind, deviceModel) {
         h("td", {}, fmtDb(e.measuredDiff, 2)),
         h("td", {}, fmtDb(e.nominalDiff, 2)),
         h("td", {}, fmtDb(e.error, 2)),
-        h("td", { class: e.pass ? "pass" : "fail" }, e.pass ? "PASS" : "FAIL"),
+        h("td", { class: e.pass ? "pass" : "fail" }, e.pass ? "PASS" : e.freqReason ? `FAIL: ${e.freqReason}` : "FAIL"),
       ]);
     });
     clear(results);
@@ -230,6 +259,7 @@ function runFixture(capture, deviceKind, deviceModel) {
           wav: encodeWav(r.int16, r.sampleRate),
           sampleRate: r.sampleRate,
           appliedConstraints: appliedConstraints(r.settings, { observed_input_channels: r.channels }),
+          ...captureFields(r, navigator.userAgent),
           takeCount: 1,
           durationS: stats.durationS,
           peakDbfs: stats.peakDbfs,
@@ -273,10 +303,14 @@ function runFixture(capture, deviceKind, deviceModel) {
       h("span", { class: "at", style: `left:${pct(TARGET_DBFS)}%` }, `${TARGET_DBFS} dBFS: aim here`),
       h("span", { class: "hi" }, "0"),
     ]),
+    micSlot,
     h("div", { class: "row" }, [toneBtn, runBtn, exportBtn]),
+    warmSlot,
     status,
     results,
+    versionLine(),
   );
+  syncCapture();
 }
 
 main().catch((e) => root.append(h("div", { class: "banner error", role: "alert" }, `The page failed to start: ${e.message}`)));

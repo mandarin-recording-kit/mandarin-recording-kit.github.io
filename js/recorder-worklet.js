@@ -1,6 +1,7 @@
 // AudioWorklet processor: mono capture at the context's native sample rate.
 // Averages all input channels (Safari can deliver stereo even when mono is asked for).
-// Messages in: {type: "start"} | {type: "stop"}. Out: {type: "level", peak, channels},
+// Messages in: {type: "start"} | {type: "stop"}. Out: {type: "level", peak, channels, frames} (frames: all
+// frames received since the node was created, recording or not, for the warm-up gate),
 // {type: "chunk", samples: Float32Array}, {type: "stopped", channels}.
 
 const LEVEL_EVERY = 1024; // frames between level messages
@@ -14,6 +15,7 @@ class RecorderProcessor extends AudioWorkletProcessor {
     this.filled = 0;
     this.peak = 0;
     this.sinceLevel = 0;
+    this.totalFrames = 0;
     this.channels = 0; // most channels seen on the input since the last "stopped"
     this.port.onmessage = (e) => {
       if (e.data.type === "start") {
@@ -54,8 +56,9 @@ class RecorderProcessor extends AudioWorkletProcessor {
       }
     }
     this.sinceLevel += frames;
+    this.totalFrames += frames;
     if (this.sinceLevel >= LEVEL_EVERY) {
-      this.port.postMessage({ type: "level", peak: this.peak, channels: n });
+      this.port.postMessage({ type: "level", peak: this.peak, channels: n, frames: this.totalFrames });
       this.peak = 0;
       this.sinceLevel = 0;
     }

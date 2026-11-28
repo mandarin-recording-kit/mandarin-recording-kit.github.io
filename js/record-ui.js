@@ -3,9 +3,10 @@ import { h, clear, typingTarget } from "./dom.js";
 import { meterDb } from "./capture.js";
 import { encodeWav } from "./wav.js";
 import { takeStats, levelWarnings, fmtDb, CLIP_DBFS, QUIET_DBFS } from "./levels.js";
-import { appliedConstraints } from "./manifest.js";
+import { appliedConstraints, captureFields } from "./manifest.js";
 import { itemHash, referenceKey } from "./plan.js";
 import { dbPut, dbListPrefix } from "./storage.js";
+import { watchCapture, warmupBanner, refreshWarmup, micLine, versionLine } from "./capture-status.js";
 
 const DEVICE_LABEL = { laptop: "laptop built-in mic", phone: "phone" };
 const DEVICE_NAME = { laptop: "laptop", phone: "phone" };
@@ -36,6 +37,9 @@ export async function runRecord(root, session, onExport) {
   let playAudio = null;
   let playUrl = null;
   let meterFill = null;
+  let warmEl = null;
+  let warm = capture.warmup(); // the warm-up gate as of the last tick
+  let seenRevision = capture.revision;
 
   const item = () => items[idx];
   const recordedCount = () => items.filter((it) => takes.has(it.key)).length;
@@ -85,6 +89,7 @@ export async function runRecord(root, session, onExport) {
 
   async function startTake() {
     if (state !== "idle") return;
+    if (!capture.warmup().ready) return render(); // the banner says why; the button and key do nothing
     stopPlayback();
     const it = item();
     let referenceUsed = false;
@@ -133,6 +138,7 @@ export async function runRecord(root, session, onExport) {
         wav: encodeWav(r.int16, r.sampleRate),
         sampleRate: r.sampleRate,
         appliedConstraints: appliedConstraints(r.settings, { observed_input_channels: r.channels }),
+        ...captureFields(r, navigator.userAgent),
         takeCount: (prev ? prev.takeCount : 0) + 1,
         durationS: stats.durationS,
         peakDbfs: stats.peakDbfs,
@@ -145,6 +151,7 @@ export async function runRecord(root, session, onExport) {
       await dbPut("takes", rec);
       takes.set(it.key, rec);
       const warns = levelWarnings(stats);
+      if (r.eventsInTake.length) warns.push("The microphone changed during this take, so it can be at the wrong pitch. Wait for the countdown, then press Re-record (r).");
       if (warns.length) say("warn", warns.join(" "));
       else if (!message) say("ok", `Saved. Peak level ${fmtDb(stats.peakDbfs, 1)} dBFS: the loudest moment of the take. Anything from ${QUIET_DBFS} to ${CLIP_DBFS} is fine; only a yellow message below the buttons asks you to record again.`);
     } catch (e) {
@@ -225,6 +232,13 @@ export async function runRecord(root, session, onExport) {
     { signal: ac.signal },
   );
   window.addEventListener("pagehide", () => state === "rec" && stopTake(), { signal: ac.signal });
+  watchCapture(capture, ac.signal, (w) => {
+    const changed = w.ready !== warm.ready || w.stalled !== warm.stalled || capture.revision !== seenRevision;
+    warm = w;
+    seenRevision = capture.revision;
+    if (changed) render();
+    else if (warmEl) refreshWarmup(warmEl, w);
+  });
 
   function itemCard(it) {
     const kids = [
@@ -256,13 +270,14 @@ export async function runRecord(root, session, onExport) {
     }
 
     meterFill = h("div");
+    warmEl = warmupBanner(warm, capture, (e) => (say("error", e.message), render()));
     const meter = h("div", { class: "meter", role: "img", "aria-label": "input level" }, meterFill, h("div", { class: "mark", style: { left: `${((CLIP_DBFS + 60) / 60) * 100}%` } }));
 
     const buttons = [
       state === "rec"
         ? h("button", { class: "primary danger", onclick: stopTake, "aria-keyshortcuts": "Space" }, "Stop (space)")
-        : h("button", { class: "primary", disabled: busy || Boolean(t), onclick: startTake, "aria-keyshortcuts": "Space" }, state === "ref" ? "Playing reference..." : "Record (space)"),
-      h("button", { disabled: busy || !t, onclick: startTake, "aria-keyshortcuts": "r" }, "Re-record (r)"),
+        : h("button", { class: "primary", disabled: busy || Boolean(t) || !warm.ready, onclick: startTake, "aria-keyshortcuts": "Space" }, state === "ref" ? "Playing reference..." : "Record (space)"),
+      h("button", { disabled: busy || !t || !warm.ready, onclick: startTake, "aria-keyshortcuts": "r" }, "Re-record (r)"),
       h("button", { disabled: busy || !t, onclick: playTake, "aria-keyshortcuts": "p" }, "Play (p)"),
     ];
     if (learner) {
@@ -283,7 +298,9 @@ export async function runRecord(root, session, onExport) {
       itemCard(it),
       h("div", { class: `rec-indicator${state === "rec" ? " on" : ""}`, role: "status" }, state === "rec" ? "RECORDING" : ""),
       meter,
+      micLine(capture, { disabled: busy, onSwitched: render, onError: (e) => (say("error", e.message), render()) }),
       h("div", { class: "muted" }, "Live level: keep the bar left of the thin mark. It turns red when you are too loud."),
+      warmEl,
       h("div", { class: "row" }, buttons),
       message ? h("div", { class: `banner ${message.kind}`, role: message.kind === "error" ? "alert" : "status" }, message.text) : null,
       t
@@ -307,6 +324,7 @@ export async function runRecord(root, session, onExport) {
         }, recorded === items.length ? "All recorded: export the session" : "Export the session"),
       ]),
       h("p", { class: "muted" }, "Takes are kept in this browser until you export. Safari can delete them after about 7 days, so export at the end of every session."),
+      versionLine(),
     );
   }
 

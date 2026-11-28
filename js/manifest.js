@@ -5,7 +5,7 @@ import { fmtDb } from "./levels.js";
 export const BASE_COLUMNS = [
   "file", "item_id", "speaker_id", "set", "device_kind", "device_model", "browser", "sample_rate",
   "applied_constraints", "take_count", "duration_s", "peak_dbfs", "clipped", "recorded_at", "tool_version", "sha256",
-  "item_hash",
+  "item_hash", "user_agent", "capture_event_at", "capture_event_cause", "capture_events_in_take", "input_label", "input_sample_rate", "input_channel_count",
 ];
 export const LEARNER_COLUMNS = ["session", "take_no", "condition", "said_wrong", "reference_used"];
 export const MANIFEST_COLUMNS = [...BASE_COLUMNS, ...LEARNER_COLUMNS];
@@ -29,10 +29,28 @@ export function appliedConstraints(settings, extra = {}) {
   return JSON.stringify({ ...out, ...extra });
 }
 
+// The take fields of the capture columns, from a Capture start()/stop() result and navigator.userAgent.
+export function captureFields(r, userAgent) {
+  return {
+    userAgent,
+    captureEventAt: r.lastEvent ? r.lastEvent.at : "",
+    captureEventCause: r.lastEvent ? r.lastEvent.cause : "",
+    captureEventsInTake: (r.eventsInTake || []).map((e) => `${e.cause}@${e.at}`).join(";"),
+    inputLabel: r.input ? r.input.label : "",
+    inputSampleRate: r.input && r.input.sampleRate !== null ? r.input.sampleRate : "",
+    inputChannelCount: r.input && r.input.channelCount !== null ? r.input.channelCount : "",
+  };
+}
+
+// Device names often start with the owner's name ("Li Wei's AirPods Pro"): the zip keeps only the part after the possessive.
+export function exportInputLabel(label) {
+  return String(label || "").replace(/^.*?['\u2019]s\s+(?=\S)/, "");
+}
+
 const isLearnerCondition = (c) => c === "read" || c === "repeat";
 
 // take: {item, sampleRate, appliedConstraints, takeCount, durationS, peakDbfs, clipped, recordedAt,
-//        saidWrong, referenceUsed, sha256, itemHash (empty for a take saved before it existed)}; meta: {speaker, deviceKind, deviceModel, browser, toolVersion, session}
+//        saidWrong, referenceUsed, sha256, itemHash and the captureFields (all empty for a take saved by an older page)}; meta: {speaker, deviceKind, deviceModel, browser, toolVersion, session}
 export function manifestRow(fileName, take, meta) {
   const learner = isLearnerCondition(take.item.condition);
   return {
@@ -53,6 +71,13 @@ export function manifestRow(fileName, take, meta) {
     tool_version: meta.toolVersion,
     sha256: take.sha256,
     item_hash: take.itemHash || "",
+    user_agent: take.userAgent || "",
+    capture_event_at: take.captureEventAt || "",
+    capture_event_cause: take.captureEventCause || "",
+    capture_events_in_take: take.captureEventsInTake || "",
+    input_label: exportInputLabel(take.inputLabel),
+    input_sample_rate: take.inputSampleRate ?? "",
+    input_channel_count: take.inputChannelCount ?? "",
     session: learner ? meta.session : "",
     take_no: learner ? take.item.take_no : "",
     condition: learner ? take.item.condition : "",

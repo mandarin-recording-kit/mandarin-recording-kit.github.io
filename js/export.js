@@ -3,7 +3,8 @@ import { manifestCsv, manifestRow, wavName } from "./manifest.js";
 import { sha256Hex } from "./sha256.js";
 
 // takes: [{item, wav: Uint8Array, sampleRate, appliedConstraints, takeCount, durationS, peakDbfs,
-//          clipped, recordedAt, saidWrong, referenceUsed, itemHash}] in plan order.
+//          clipped, recordedAt, saidWrong, referenceUsed, itemHash, userAgent, captureEventAt,
+//          captureEventCause, captureEventsInTake, inputLabel, inputSampleRate, inputChannelCount}] in plan order.
 // Returns {zip: Uint8Array, manifest: string, files: string[]}.
 export async function buildSessionZip(JSZip, takes, meta) {
   const zip = new JSZip();

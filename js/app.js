@@ -143,7 +143,7 @@ async function recordLanding() {
   root.append(
     h("h1", {}, "Recording kit"),
     tabs(),
-    h("p", { class: "muted" }, `Version ${TOOL_VERSION}. Audio stays on this device. It leaves only in the zip you export.`),
+    h("p", { class: "muted" }, `Kit version ${TOOL_VERSION}. Audio stays on this device. It leaves only in the zip you export.`),
   );
   if (problems.length) return showProblems(root, problems);
   root.append(

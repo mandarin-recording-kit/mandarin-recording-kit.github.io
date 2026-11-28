@@ -14,8 +14,8 @@ The files are served exactly as they are in this folder.
 Files
 - `index.html`, `js/app.js`: landing screen and mode switch.
 - `js/record-ui.js`, `js/export-ui.js`, `js/label-ui.js`: the screens.
-- `js/capture.js`, `js/recorder-worklet.js`: microphone capture with no automatic gain, echo or noise processing, saved as mono WAV.
-- `js/wav.js`, `levels.js`, `csv.js`, `plan.js`, `reference-index.js`, `manifest.js`, `export.js`, `batch.js`, `labels.js`, `fixture.js`, `browser.js`, `sha256.js`: pure helper modules.
+- `js/capture.js`, `js/recorder-worklet.js`: microphone capture with no automatic gain, echo or noise processing, saved as mono WAV; `js/capture-status.js`: the countdown, microphone line and version line the two pages show.
+- `js/wav.js`, `levels.js`, `csv.js`, `plan.js`, `reference-index.js`, `manifest.js`, `export.js`, `batch.js`, `labels.js`, `fixture.js`, `warmup.js` (the 30 s warm-up gate), `browser.js`, `sha256.js`: pure helper modules.
 - `fixture.html`: a tone-generator page that checks the browser applies no automatic gain control.
 - `vendor/jszip-3.10.1.min.js`: the zip library (MIT; licence in `vendor/JSZIP-LICENSE.txt`).
 - `js/version.js`: the tool version, written into every export.
