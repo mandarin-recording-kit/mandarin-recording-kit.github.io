@@ -72,8 +72,9 @@ async function main() {
     h("p", {}, "The page plays a steady 1 kHz tone through the speakers and records it with the microphone, in three steps of 3 seconds: full level, then 6 dB quieter, then 12 dB quieter. If the browser applies automatic gain control, the recorded steps will not drop by those amounts. Keep the room quiet and the speaker near the microphone."),
     h("label", { for: "device" }, "Device"),
     device,
-    h("label", { for: "model" }, "Device model"),
+    h("label", { for: "model" }, "Device model (the phone or laptop you are recording on)"),
     model,
+    h("p", { class: "muted" }, "Type the model of the device you are recording on, for example iPhone 16 or MacBook Pro 14-inch. Not sure? iPhone: Settings, General, About. Mac: Apple menu, About This Mac."),
     h("label", { class: "check" }, consent, "I agree that this page asks for the microphone."),
     h("div", { class: "row" }, [start]),
     errors,
@@ -193,9 +194,9 @@ function runFixture(capture, deviceKind, deviceModel) {
       verdict = `FAIL: step ${clipped.join(" and ")} clipped (the peak reached the top of the meter), so the steps cannot be compared. Lower the system volume or drag the slider left until the peak sits at the ${TARGET_DBFS} dBFS tick, then run again.`;
     } else if (allPass) {
       verdict = `PASS: the steps differ as expected, within ${FIXTURE_TOLERANCE_DB} dB. No automatic gain control seen.`;
-      if (step1OutsideTarget(evals)) verdict += ` Note: step 1 peaked at ${fmtDb(evals[0].peakDbfs, 1)} dBFS, outside the aim of ${aim}; a run on the aim is better evidence.`;
+      if (step1OutsideTarget(evals)) verdict += ` Note: step 1's tone peaked at ${fmtDb(evals[0].tonePeakDbfs, 1)} dBFS, outside the aim of ${aim}; a run on the aim is better evidence.`;
     } else {
-      verdict = `FAIL: at least one step is more than ${FIXTURE_TOLERANCE_DB} dB from nominal, or silent. Check the tone is audible, then run again; if it still fails the browser is adjusting the level.`;
+      verdict = `FAIL: at least one step is more than ${FIXTURE_TOLERANCE_DB} dB from nominal, or silent or without the tone. Check the tone is audible, then run again; if it still fails the browser is adjusting the level.`;
     }
     setStatus(verdict, allPass ? "ok" : "error");
     const rows = evals.map((e, i) => {
@@ -203,7 +204,7 @@ function runFixture(capture, deviceKind, deviceModel) {
         h("td", {}, String(e.step)),
         h("td", {}, `${FIXTURE_STEPS_DB[i]} dB`),
         h("td", {}, fmtDb(e.peakDbfs, 1)),
-        h("td", {}, fmtDb(e.rmsDbfs, 2)),
+        h("td", {}, fmtDb(e.toneDbfs, 2)),
         h("td", {}, fmtDb(e.measuredDiff, 2)),
         h("td", {}, fmtDb(e.nominalDiff, 2)),
         h("td", {}, fmtDb(e.error, 2)),
@@ -213,7 +214,7 @@ function runFixture(capture, deviceKind, deviceModel) {
     clear(results);
     results.append(
       h("table", {}, [
-        h("thead", {}, h("tr", {}, ["Step", "Nominal", "Peak dBFS", "RMS dBFS", "Measured vs previous step", "Nominal vs previous step", "Error", "Result"].map((t) => h("th", {}, t)))),
+        h("thead", {}, h("tr", {}, ["Step", "Nominal", "Peak dBFS", "Tone dBFS", "Measured vs previous step", "Nominal vs previous step", "Error", "Result"].map((t) => h("th", {}, t)))),
         h("tbody", {}, rows),
       ]),
     );

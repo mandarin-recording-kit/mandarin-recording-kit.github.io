@@ -26,6 +26,21 @@ export function rmsDbfs(int16) {
   return toDb(Math.sqrt(sum / int16.length) / FULL_SCALE);
 }
 
+// Level of the sine at `hz` as an RMS (amplitude / sqrt 2): a sine/cosine projection, so noise at other
+// frequencies adds almost nothing. The same arithmetic as tone_dbfs in src/mpm/kit/wavio.py.
+export function toneDbfs(int16, sampleRate, hz) {
+  if (int16.length === 0) return FLOOR_DBFS;
+  const step = (2 * Math.PI * hz) / sampleRate;
+  let cosSum = 0;
+  let sinSum = 0;
+  for (let i = 0; i < int16.length; i++) {
+    const angle = step * i;
+    cosSum += int16[i] * Math.cos(angle);
+    sinSum += int16[i] * Math.sin(angle);
+  }
+  return toDb((2 * Math.hypot(cosSum, sinSum)) / int16.length / Math.SQRT2 / FULL_SCALE);
+}
+
 export function takeStats(int16, sampleRate) {
   const peak = peakDbfs(int16);
   return {
