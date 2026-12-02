@@ -1,5 +1,5 @@
 // Export screen: lists missing items, builds the zip, downloads it. Browser only.
-import { h, clear, saveBlob, canShareFile, shareFile } from "./dom.js";
+import { h, clear, put, saveBlob, canShareFile, shareFile } from "./dom.js";
 import { buildSessionZip } from "./export.js";
 import { browserSummary } from "./browser.js";
 import { TOOL_VERSION } from "./version.js";
@@ -31,7 +31,7 @@ export function runExport(root, session, takes, back) {
       saveBlob(lastBlob, zipName);
       status = {
         kind: "ok",
-        text: `Exported ${out.files.length} recordings as ${zipName}. Check your Downloads. On an iPhone, if nothing appears, use "Share or save to Files" below. Then upload the zip to the shared folder.`,
+        text: `Exported ${out.files.length} recordings as ${zipName}. Check your Downloads. On an iPhone, if nothing appears, use "Share or save to Files" below. Then send the zip the same day as an attachment in your Upwork message room with the developer.`,
       };
     } catch (e) {
       status = { kind: "error", text: `The export failed: ${e.message}` };
@@ -49,7 +49,7 @@ export function runExport(root, session, takes, back) {
   }
 
   async function clearTakes() {
-    if (!window.confirm("Delete the saved takes of this session from this browser? Only do this after the zip is uploaded.")) return;
+    if (!window.confirm("Delete the saved takes of this session from this browser? Only do this after you have sent the zip.")) return;
     await dbDeletePrefix("takes", `${session.speaker}|${session.sessionId}|`);
     takes.clear();
     window.location.reload();
@@ -57,12 +57,12 @@ export function runExport(root, session, takes, back) {
 
   function render() {
     clear(root);
-    root.append(
+    put(root, 
       h("h1", {}, "Export the session"),
       h("p", {}, `${have.length} of ${plan.items.length} items are recorded for ${session.speaker}, plan ${plan.name}.`),
     );
     if (missing.length) {
-      root.append(
+      put(root, 
         h("div", { class: "banner warn" }, [
           `${missing.length} item${missing.length > 1 ? "s are" : " is"} not recorded:`,
           h("ul", {}, missing.map((it) => h("li", {}, `${it.item_id}${it.take_no > 1 ? ` take ${it.take_no}` : ""} ${it.hanzi}`))),
@@ -70,7 +70,7 @@ export function runExport(root, session, takes, back) {
         ]),
       );
     }
-    root.append(
+    put(root, 
       h("div", { class: "row" }, [
         h("button", { class: "primary", disabled: have.length === 0, onclick: doExport }, missing.length ? "Export anyway" : "Export the zip"),
         lastBlob && canShareFile(lastBlob, zipName, "application/zip") ? h("button", { onclick: share }, "Share or save to Files") : null,

@@ -1,5 +1,5 @@
 // Label mode screen (blind rating). Browser only; state rules live in labels.js.
-import { h, clear, typingTarget, saveBlob } from "./dom.js";
+import { h, clear, put, typingTarget, saveBlob } from "./dom.js";
 import { dbPut, dbListPrefix } from "./storage.js";
 import { TOOL_VERSION } from "./version.js";
 import {
@@ -164,7 +164,7 @@ export async function runLabel(root, { batch, audio }) {
     const msg = message ? h("div", { class: "banner warn", role: "status" }, message) : null;
     if (idx >= batch.items.length) {
       const left = batch.items.length - doneCount();
-      root.append(...head,
+      put(root, ...head,
         h("h1", {}, "End of the batch"),
         h("p", {}, `${doneCount()} of ${batch.items.length} items are labelled.${left ? ` ${left} are not done yet; they are left out of the file. Go back to finish them.` : ""}`),
         msg,
@@ -173,7 +173,7 @@ export async function runLabel(root, { batch, audio }) {
     }
     const it = batch.items[idx];
     const l = labels[it.batch_item_id];
-    root.append(...head,
+    put(root, ...head,
       h("div", { class: "muted" }, `Item ${idx + 1} of ${batch.items.length}. ${doneCount()} done.`),
       h("section", { class: "card" }, h("div", { class: "hanzi", lang: "zh-Hans" }, it.hanzi)),
       h("div", { class: "row" }, [

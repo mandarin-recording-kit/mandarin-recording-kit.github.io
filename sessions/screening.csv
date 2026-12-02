@@ -23,7 +23,7 @@ order,item_id,take_no,set,category,kind,hanzi,pinyin_marks,pinyin_numbers,spoken
 22,R-MP-022,1,R,minimal_pair,word,蓝,lán,lan2,2,↗,blue,,,record,,,
 23,R-MP-023,1,R,minimal_pair,word,农,nóng,nong2,2,↗,farming,,,record,,,
 24,R-MP-024,1,R,minimal_pair,word,龙,lóng,long2,2,↗,dragon,,,record,,,
-25,R-MP-025,1,R,minimal_pair,word,分,fēn,fen1,1,→,minute,,,record,,,
+25,R-MP-025,1,R,minimal_pair,word,分,fēn,fen1,1,→,minute; divide,,,record,,,
 26,R-MP-026,1,R,minimal_pair,word,风,fēng,feng1,1,→,wind,,,record,,,
 27,R-MP-027,1,R,minimal_pair,word,心,xīn,xin1,1,→,heart,,,record,,,
 28,R-MP-028,1,R,minimal_pair,word,星,xīng,xing1,1,→,star,,,record,,,

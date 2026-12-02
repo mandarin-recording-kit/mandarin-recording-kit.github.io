@@ -17,6 +17,12 @@ export function h(tag, attrs = {}, ...children) {
   return el;
 }
 
+// Appends the children that exist. Node.append turns null into the text "null", so a conditional child
+// (`cond ? node : null`) must not be passed to it directly; h() already skips them.
+export function put(el, ...children) {
+  el.append(...children.flat().filter((c) => c !== null && c !== undefined && c !== false));
+}
+
 export function clear(el) {
   while (el.firstChild) el.removeChild(el.firstChild);
 }

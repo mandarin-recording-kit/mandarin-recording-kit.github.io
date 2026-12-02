@@ -46,6 +46,12 @@ export class Capture {
     return t ? t.label : "";
   }
 
+  // The active track's reported sample rate, or null when the browser does not say.
+  get inputRate() {
+    const t = this.stream && this.stream.getAudioTracks()[0];
+    return t ? t.getSettings().sampleRate ?? null : null;
+  }
+
   get inputId() {
     const t = this.stream && this.stream.getAudioTracks()[0];
     return t ? t.getSettings().deviceId || "" : "";

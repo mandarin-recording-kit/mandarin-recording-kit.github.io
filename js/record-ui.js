@@ -1,5 +1,6 @@
 // Record and learner mode screen. Browser only; the logic it relies on is in the pure modules.
-import { h, clear, typingTarget } from "./dom.js";
+import { h, clear, put, typingTarget } from "./dom.js";
+import { inputProblem, INPUT_ADVICE } from "./input-check.js";
 import { meterDb } from "./capture.js";
 import { encodeWav } from "./wav.js";
 import { takeStats, levelWarnings, fmtDb, CLIP_DBFS, QUIET_DBFS } from "./levels.js";
@@ -40,6 +41,11 @@ export async function runRecord(root, session, onExport) {
   let warmEl = null;
   let warm = capture.warmup(); // the warm-up gate as of the last tick
   let seenRevision = capture.revision;
+
+  // A Bluetooth or low-rate input blocks recording until the input changes or the speaker ticks "record anyway".
+  let allowedInput = "";
+  const inputKey = () => `${capture.inputId}|${capture.inputLabel}`;
+  const inputBlocked = () => inputProblem(capture.inputLabel, capture.inputRate) !== null && allowedInput !== inputKey();
 
   const item = () => items[idx];
   const recordedCount = () => items.filter((it) => takes.has(it.key)).length;
@@ -89,7 +95,7 @@ export async function runRecord(root, session, onExport) {
 
   async function startTake() {
     if (state !== "idle") return;
-    if (!capture.warmup().ready) return render(); // the banner says why; the button and key do nothing
+    if (!capture.warmup().ready || inputBlocked()) return render(); // the banner says why; the button and key do nothing
     stopPlayback();
     const it = item();
     let referenceUsed = false;
@@ -240,6 +246,14 @@ export async function runRecord(root, session, onExport) {
     else if (warmEl) refreshWarmup(warmEl, w);
   });
 
+  function inputWarning() {
+    const problem = inputProblem(capture.inputLabel, capture.inputRate);
+    if (!problem) return null;
+    const box = h("input", { type: "checkbox", disabled: state !== "idle", onchange: (e) => { allowedInput = e.target.checked ? inputKey() : ""; render(); } });
+    box.checked = allowedInput === inputKey();
+    return h("div", { class: "banner warn", role: "alert" }, h("div", {}, `${problem} ${INPUT_ADVICE}`), h("label", {}, box, " Record anyway (I know this is not the device's own microphone) / 仍然录音（我知道这不是本设备自带的麦克风）"));
+  }
+
   function itemCard(it) {
     const kids = [
       h("div", { class: "item-id" }, `${it.item_id}${it.take_no > 1 ? ` (take ${it.take_no})` : ""}${it.set ? ` | set ${it.set}` : ""}`),
@@ -276,8 +290,8 @@ export async function runRecord(root, session, onExport) {
     const buttons = [
       state === "rec"
         ? h("button", { class: "primary danger", onclick: stopTake, "aria-keyshortcuts": "Space" }, "Stop (space)")
-        : h("button", { class: "primary", disabled: busy || Boolean(t) || !warm.ready, onclick: startTake, "aria-keyshortcuts": "Space" }, state === "ref" ? "Playing reference..." : "Record (space)"),
-      h("button", { disabled: busy || !t || !warm.ready, onclick: startTake, "aria-keyshortcuts": "r" }, "Re-record (r)"),
+        : h("button", { class: "primary", disabled: busy || Boolean(t) || !warm.ready || inputBlocked(), onclick: startTake, "aria-keyshortcuts": "Space" }, state === "ref" ? "Playing reference..." : "Record (space)"),
+      h("button", { disabled: busy || !t || !warm.ready || inputBlocked(), onclick: startTake, "aria-keyshortcuts": "r" }, "Re-record (r)"),
       h("button", { disabled: busy || !t, onclick: playTake, "aria-keyshortcuts": "p" }, "Play (p)"),
     ];
     if (learner) {
@@ -287,7 +301,7 @@ export async function runRecord(root, session, onExport) {
     }
 
     clear(root);
-    root.append(
+    put(root, 
       h("div", { class: "muted" }, `${session.speaker} | ${plan.name} | ${DEVICE_LABEL[session.deviceKind] || session.deviceKind}: ${session.deviceModel}`),
       h("div", { class: "progress", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(items.length), "aria-valuenow": String(recorded) }, h("div", { style: { width: `${(recorded / items.length) * 100}%` } })),
       h("div", { class: "muted" }, `Item ${idx + 1} of ${items.length}. ${recorded} recorded.`),
@@ -299,6 +313,7 @@ export async function runRecord(root, session, onExport) {
       h("div", { class: `rec-indicator${state === "rec" ? " on" : ""}`, role: "status" }, state === "rec" ? "RECORDING" : ""),
       meter,
       micLine(capture, { disabled: busy, onSwitched: render, onError: (e) => (say("error", e.message), render()) }),
+      inputWarning(),
       h("div", { class: "muted" }, "Live level: keep the bar left of the thin mark. It turns red when you are too loud."),
       warmEl,
       h("div", { class: "row" }, buttons),

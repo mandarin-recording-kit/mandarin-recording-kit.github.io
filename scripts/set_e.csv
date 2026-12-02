@@ -104,11 +104,11 @@ E-T14-015,E,tone_pair,面条,miān tiáo,mian4 tiao2,1 2,→ ↗,noodles,"Say �
 E-T14-016,E,tone_pair,训练,xūn liàn,xun4 lian4,1 4,→ ↘,training,"Say 训 (syllable 1) as xūn (→), not xùn. / 把“训”（第1个音节）读成 xūn（→），不要读成 xùn。",laptop,A-03,tonePair,"[{""index"":0,""say_tone"":1}]",T14,R-TP-047
 E-T14-017,E,yi_bu,一,yì,yi1,4,↘,one,"Say 一 as yì (↘), not yī. / 把“一”读成 yì（↘），不要读成 yī。",phone,A-02,word,"[{""index"":0,""say_tone"":4}]",T14,R-YB-001
 E-T14-018,E,yi_bu,一月,yī yuē,yi1 yue4,1 1,→ →,January,"Say 月 (syllable 2) as yuē (→), not yuè. / 把“月”（第2个音节）读成 yuē（→），不要读成 yuè。",laptop,A-03,word,"[{""index"":1,""say_tone"":1}]",T14,R-YB-003
-E-T14-019,E,yi_bu,一样,yī yāng,yi1 yang4,2 1,↗ →,the same,"Say 样 (syllable 2) as yāng (→), not yàng. / 把“样”（第2个音节）读成 yāng（→），不要读成 yàng。",phone,A-02,word,"[{""index"":1,""say_tone"":1}]",T14,R-YB-004
+E-T14-019,E,yi_bu,一样,yī yāng,yi1 yang4,2 1,↗ →,the same,"Say 样 (syllable 2) as yāng (→), not yàng. Keep 一 as yí (↗), as shown. / 把“样”（第2个音节）读成 yāng（→），不要读成 yàng。“一”请保持读 yí（↗），如所示。",phone,A-02,word,"[{""index"":1,""say_tone"":1}]",T14,R-YB-004
 E-T14-020,E,yi_bu,看一看,kàn yi kān,kan4 yi5 kan4,4 5 1,↘ · →,have a look,"Say 看 (syllable 3) as kān (→), not kàn. / 把“看”（第3个音节）读成 kān（→），不要读成 kàn。",laptop,A-03,word,"[{""index"":2,""say_tone"":1}]",T14,R-YB-011
-E-T14-021,E,yi_bu,不是,bù shī,bu4 shi4,2 1,↗ →,is not,"Say 是 (syllable 2) as shī (→), not shì. / 把“是”（第2个音节）读成 shī（→），不要读成 shì。",phone,A-03,word,"[{""index"":1,""say_tone"":1}]",T14,R-YB-013
-E-T14-022,E,yi_bu,不用,bù yōng,bu4 yong4,2 1,↗ →,no need,"Say 用 (syllable 2) as yōng (→), not yòng. / 把“用”（第2个音节）读成 yōng（→），不要读成 yòng。",laptop,A-01,word,"[{""index"":1,""say_tone"":1}]",T14,R-YB-015
-E-T14-023,E,yi_bu,不吃,bù chì,bu4 chi1,4 4,↘ ↘,not eat,"Say 吃 (syllable 2) as chì (↘), not chī. / 把“吃”（第2个音节）读成 chì（↘），不要读成 chī。",phone,A-02,word,"[{""index"":1,""say_tone"":4}]",T14,R-YB-018
+E-T14-021,E,yi_bu,不是,bù shī,bu4 shi4,2 1,↗ →,is not,"Say 是 (syllable 2) as shī (→), not shì. Keep 不 as bú (↗), as shown. / 把“是”（第2个音节）读成 shī（→），不要读成 shì。“不”请保持读 bú（↗），如所示。",phone,A-03,word,"[{""index"":1,""say_tone"":1}]",T14,R-YB-013
+E-T14-022,E,yi_bu,不用,bù yōng,bu4 yong4,2 1,↗ →,no need,"Say 用 (syllable 2) as yōng (→), not yòng. Keep 不 as bú (↗), as shown. / 把“用”（第2个音节）读成 yōng（→），不要读成 yòng。“不”请保持读 bú（↗），如所示。",laptop,A-01,word,"[{""index"":1,""say_tone"":1}]",T14,R-YB-015
+E-T14-023,E,yi_bu,不吃,bù chì,bu4 chi1,4 4,↘ ↘,not eat,"Say 吃 (syllable 2) as chì (↘), not chī. Keep 不 as bù (↘), as shown. / 把“吃”（第2个音节）读成 chì（↘），不要读成 chī。“不”请保持读 bù（↘），如所示。",phone,A-02,word,"[{""index"":1,""say_tone"":4}]",T14,R-YB-018
 E-T14-024,E,yi_bu,对不起,duī bu qǐ,dui4 bu5 qi3,1 5 3,→ · ↘↗,sorry,"Say 对 (syllable 1) as duī (→), not duì. / 把“对”（第1个音节）读成 duī（→），不要读成 duì。",laptop,A-02,word,"[{""index"":0,""say_tone"":1}]",T14,R-YB-023
 E-T14-025,E,minimal_pair,吹,chuì,chui1,4,↘,blow,"Say 吹 as chuì (↘), not chuī. / 把“吹”读成 chuì（↘），不要读成 chuī。",laptop,A-03,word,"[{""index"":0,""say_tone"":4}]",T14,R-MP-009
 E-T14-026,E,minimal_pair,苏,sù,su1,4,↘,Jiangsu; surname Su,"Say 苏 as sù (↘), not sū. / 把“苏”读成 sù（↘），不要读成 sū。",phone,A-01,word,"[{""index"":0,""say_tone"":4}]",T14,R-MP-014
@@ -132,9 +132,9 @@ E-T23-005,E,single_syllable,采,cái,cai3,2,↗,pick,"Say 采 as cái (↗), not
 E-T23-006,E,single_syllable,节,jiě,jie2,3,↘↗,festival,"Say 节 as jiě (↘↗), not jié. / 把“节”读成 jiě（↘↗），不要读成 jié。",phone,A-02,syllable,"[{""index"":0,""say_tone"":3}]",T23,R-SYL-044
 E-T23-007,E,single_syllable,摇,yǎo,yao2,3,↘↗,shake,"Say 摇 as yǎo (↘↗), not yáo. / 把“摇”读成 yǎo（↘↗），不要读成 yáo。",laptop,A-03,syllable,"[{""index"":0,""say_tone"":3}]",T23,R-SYL-053
 E-T23-008,E,single_syllable,咬,yáo,yao3,2,↗,bite,"Say 咬 as yáo (↗), not yǎo. / 把“咬”读成 yáo（↗），不要读成 yǎo。",phone,A-01,syllable,"[{""index"":0,""say_tone"":2}]",T23,R-SYL-054
-E-T23-009,E,single_syllable,叵,pó,po3,2,↗,improbable (居心叵测),"Say 叵 as pó (↗), not pǒ. / 把“叵”读成 pó（↗），不要读成 pǒ。",laptop,A-02,syllable,"[{""index"":0,""say_tone"":2}]",T23,R-SYL-057
+E-T23-009,E,single_syllable,叵,pó,po3,2,↗,"cannot (literary), as in 居心叵测 ""ill-intentioned, up to no good""","Say 叵 as pó (↗), not pǒ. / 把“叵”读成 pó（↗），不要读成 pǒ。",laptop,A-02,syllable,"[{""index"":0,""say_tone"":2}]",T23,R-SYL-057
 E-T23-010,E,single_syllable,婆,pǒ,po2,3,↘↗,old woman,"Say 婆 as pǒ (↘↗), not pó. / 把“婆”读成 pǒ（↘↗），不要读成 pó。",phone,A-03,syllable,"[{""index"":0,""say_tone"":3}]",T23,R-SYL-060
-E-T23-011,E,single_syllable,迷,mǐ,mi2,3,↘↗,lost,"Say 迷 as mǐ (↘↗), not mí. / 把“迷”读成 mǐ（↘↗），不要读成 mí。",laptop,A-01,syllable,"[{""index"":0,""say_tone"":3}]",T23,R-SYL-069
+E-T23-011,E,single_syllable,迷,mǐ,mi2,3,↘↗,"be lost, be confused, fan (as in 球迷)","Say 迷 as mǐ (↘↗), not mí. / 把“迷”读成 mǐ（↘↗），不要读成 mí。",laptop,A-01,syllable,"[{""index"":0,""say_tone"":3}]",T23,R-SYL-069
 E-T23-012,E,single_syllable,尺,chí,chi3,2,↗,ruler,"Say 尺 as chí (↗), not chǐ. / 把“尺”读成 chí（↗），不要读成 chǐ。",phone,A-02,syllable,"[{""index"":0,""say_tone"":2}]",T23,R-SYL-080
 E-T23-013,E,single_syllable,全,quǎn,quan2,3,↘↗,whole,"Say 全 as quǎn (↘↗), not quán. / 把“全”读成 quǎn（↘↗），不要读成 quán。",laptop,A-03,syllable,"[{""index"":0,""say_tone"":3}]",T23,R-SYL-092
 E-T23-014,E,single_syllable,想,xiáng,xiang3,2,↗,think,"Say 想 as xiáng (↗), not xiǎng. / 把“想”读成 xiáng（↗），不要读成 xiǎng。",phone,A-03,syllable,"[{""index"":0,""say_tone"":2}]",T23,R-SYL-099
@@ -200,7 +200,7 @@ E-T23-073,E,short_sentence,周末我想看爷爷。,zhōu mò wǒ xiáng kàn y�
 E-T23-074,E,short_sentence,你想带朋友来吗？,nǐ xiǎng dài péng you lǎi ma,ni3 xiang3 dai4 peng2 you5 lai2 ma5,2 3 4 2 5 3 5,↗ ↘↗ ↘ ↗ · ↘↗ ·,Do you want to bring a friend?,"Say 来 (syllable 6) as lǎi (↘↗), not lái. / 把“来”（第6个音节）读成 lǎi（↘↗），不要读成 lái。",phone,A-01,phrase,"[{""index"":5,""say_tone"":3}]",T23,R-SS-053
 E-T23-075,E,short_sentence,我今天不舒服。,wó jīn tiān bù shū fu,wo3 jin1 tian1 bu4 shu1 fu5,2 1 1 4 1 5,↗ → → ↘ → ·,I don't feel well today.,"Say 我 (syllable 1) as wó (↗), not wǒ. / 把“我”（第1个音节）读成 wó（↗），不要读成 wǒ。",laptop,A-01,phrase,"[{""index"":0,""say_tone"":2}]",T23,R-SS-066
 E-T4SHORT-001,E,single_syllable,换,huàn,huan4,4,↘,change,"Say 换 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“换”读第四声，但降得浅、降得短，不要一降到底。",laptop,A-02,syllable,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT,R-SYL-026
-E-T4SHORT-002,E,single_syllable,菜,cài,cai4,4,↘,dish,"Say 菜 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“菜”读第四声，但降得浅、降得短，不要一降到底。",phone,A-03,syllable,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT,R-SYL-039
+E-T4SHORT-002,E,single_syllable,菜,cài,cai4,4,↘,"dish, vegetable","Say 菜 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“菜”读第四声，但降得浅、降得短，不要一降到底。",phone,A-03,syllable,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT,R-SYL-039
 E-T4SHORT-003,E,single_syllable,破,pò,po4,4,↘,broken,"Say 破 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“破”读第四声，但降得浅、降得短，不要一降到底。",laptop,A-01,syllable,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT,R-SYL-058
 E-T4SHORT-004,E,single_syllable,过,guò,guo4,4,↘,pass,"Say 过 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“过”读第四声，但降得浅、降得短，不要一降到底。",phone,A-01,syllable,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT,R-SYL-061
 E-T4SHORT-005,E,single_syllable,这,zhè,zhe4,4,↘,this,"Say 这 in the fourth tone but stop the fall halfway: a short, shallow fall, not all the way down. / 把“这”读第四声，但降得浅、降得短，不要一降到底。",laptop,A-01,syllable,"[{""index"":0,""say_tone"":4,""shallow"":true}]",T4SHORT,R-SYL-074
@@ -227,7 +227,7 @@ E-T4SHORT-025,E,short_sentence,我不想开会。,wǒ bù xiǎng kāi huì,wo3 b
 E-TONE-001,E,single_syllable,劳,lāo,lao2,1,→,labor,"Say 劳 as lāo (→), not láo. / 把“劳”读成 lāo（→），不要读成 láo。",laptop,A-01,syllable,"[{""index"":0,""say_tone"":1}]",TONE,R-SYL-018
 E-TONE-002,E,single_syllable,环,huàn,huan2,4,↘,ring,"Say 环 as huàn (↘), not huán. / 把“环”读成 huàn（↘），不要读成 huán。",phone,A-02,syllable,"[{""index"":0,""say_tone"":4}]",TONE,R-SYL-028
 E-TONE-003,E,single_syllable,窗,chuǎng,chuang1,3,↘↗,window,"Say 窗 as chuǎng (↘↗), not chuāng. / 把“窗”读成 chuǎng（↘↗），不要读成 chuāng。",laptop,A-03,syllable,"[{""index"":0,""say_tone"":3}]",TONE,R-SYL-030
-E-TONE-004,E,single_syllable,接,jié,jie1,2,↗,connect,"Say 接 as jié (↗), not jiē. / 把“接”读成 jié（↗），不要读成 jiē。",phone,A-03,syllable,"[{""index"":0,""say_tone"":2}]",TONE,R-SYL-043
+E-TONE-004,E,single_syllable,接,jié,jie1,2,↗,"connect, receive, pick up (a person), answer (a call)","Say 接 as jié (↗), not jiē. / 把“接”读成 jié（↗），不要读成 jiē。",phone,A-03,syllable,"[{""index"":0,""say_tone"":2}]",TONE,R-SYL-043
 E-TONE-005,E,single_syllable,取,qù,qu3,4,↘,take,"Say 取 as qù (↘), not qǔ. / 把“取”读成 qù（↘），不要读成 qǔ。",laptop,A-02,syllable,"[{""index"":0,""say_tone"":4}]",TONE,R-SYL-048
 E-TONE-006,E,single_syllable,岁,suǐ,sui4,3,↘↗,year of age,"Say 岁 as suǐ (↘↗), not suì. / 把“岁”读成 suǐ（↘↗），不要读成 suì。",phone,A-03,syllable,"[{""index"":0,""say_tone"":3}]",TONE,R-SYL-068
 E-TONE-007,E,tone_pair,公司,gǒng sī,gong1 si1,3 1,↘↗ →,company,"Say 公 (syllable 1) as gǒng (↘↗), not gōng. / 把“公”（第1个音节）读成 gǒng（↘↗），不要读成 gōng。",phone,A-02,tonePair,"[{""index"":0,""say_tone"":3}]",TONE,R-TP-001
@@ -242,7 +242,7 @@ E-TONE-015,E,minimal_pair,张,zhǎng,zhang1,3,↘↗,surname Zhang; sheet,"Say �
 E-TONE-016,E,minimal_pair,脏,záng,zang1,2,↗,dirty,"Say 脏 as záng (↗), not zāng. / 把“脏”读成 záng（↗），不要读成 zāng。",phone,A-02,word,"[{""index"":0,""say_tone"":2}]",TONE,R-MP-004
 E-TONE-017,E,minimal_pair,催,cuǐ,cui1,3,↘↗,urge,"Say 催 as cuǐ (↘↗), not cuī. / 把“催”读成 cuǐ（↘↗），不要读成 cuī。",laptop,A-03,word,"[{""index"":0,""say_tone"":3}]",TONE,R-MP-010
 E-TONE-018,E,minimal_pair,书,shú,shu1,2,↗,book,"Say 书 as shú (↗), not shū. / 把“书”读成 shú（↗），不要读成 shū。",phone,A-03,word,"[{""index"":0,""say_tone"":2}]",TONE,R-MP-013
-E-TONE-019,E,minimal_pair,分,fén,fen1,2,↗,minute,"Say 分 as fén (↗), not fēn. / 把“分”读成 fén（↗），不要读成 fēn。",laptop,A-02,word,"[{""index"":0,""say_tone"":2}]",TONE,R-MP-025
+E-TONE-019,E,minimal_pair,分,fén,fen1,2,↗,minute; divide,"Say 分 as fén (↗), not fēn. / 把“分”读成 fén（↗），不要读成 fēn。",laptop,A-02,word,"[{""index"":0,""say_tone"":2}]",TONE,R-MP-025
 E-TONE-020,E,minimal_pair,炉,lū,lu2,1,→,stove,"Say 炉 as lū (→), not lú. / 把“炉”读成 lū（→），不要读成 lú。",phone,A-02,word,"[{""index"":0,""say_tone"":1}]",TONE,R-MP-036
 E-TONE-021,E,short_sentence,请问可以打包吗？,qìng wèn kě yǐ dǎ bāo ma,qing3 wen4 ke3 yi3 da3 bao1 ma5,4 4 2 3 3 1 5,↘ ↘ ↗ ↘↗ ↘↗ → ·,"Excuse me, can I get this to go?","Say 请 (syllable 1) as qìng (↘), not qǐng. / 把“请”（第1个音节）读成 qìng（↘），不要读成 qǐng。",laptop,A-01,phrase,"[{""index"":0,""say_tone"":4}]",TONE,R-SS-007
 E-TONE-022,E,short_sentence,可以刷卡吗？,kě yǐ shuā kà ma,ke3 yi3 shua1 ka3 ma5,2 3 1 4 5,↗ ↘↗ → ↘ ·,Can I pay by card?,"Say 卡 (syllable 4) as kà (↘), not kǎ. / 把“卡”（第4个音节）读成 kà（↘），不要读成 kǎ。",phone,A-02,phrase,"[{""index"":3,""say_tone"":4}]",TONE,R-SS-015

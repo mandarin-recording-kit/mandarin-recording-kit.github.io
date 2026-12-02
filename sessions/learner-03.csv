@@ -4,7 +4,7 @@ order,item_id,take_no,set,category,kind,hanzi,pinyin_marks,pinyin_numbers,spoken
 3,CAL-03,1,CAL,calibration,syllable,马,mǎ,ma3,3,↘↗,horse,,laptop,read,,,
 4,CAL-04,1,CAL,calibration,syllable,骂,mà,ma4,4,↘,scold,,laptop,read,,,
 5,CAL-05,1,CAL,calibration,phrase,妈妈骑马，马慢，妈妈骂马,mā ma qí mǎ mǎ màn mā ma mà mǎ,ma1 ma5 qi2 ma3 ma3 man4 ma1 ma5 ma4 ma3,1 5 2 3 3 4 1 5 4 3,→ · ↗ ↘↗ ↘↗ ↘ → · ↘ ↘↗,Mom rides the horse; the horse is slow; Mom scolds the horse.,,laptop,read,,,
-6,R-SYL-073,3,R,single_syllable,syllable,者,zhě,zhe3,3,↘↗,person,,laptop,read,,,
+6,R-SYL-073,3,R,single_syllable,syllable,者,zhě,zhe3,3,↘↗,"-er, one who",,laptop,read,,,
 7,R-MP-012,1,R,minimal_pair,word,惨,cǎn,can3,3,↘↗,miserable,,laptop,read,,,
 8,R-SS-008,1,R,short_sentence,phrase,我们一共三个人。,wǒ men yī gòng sān ge rén,wo3 men5 yi1 gong4 san1 ge5 ren2,3 5 2 4 1 5 2,↘↗ · ↗ ↘ → · ↗,There are three of us in total.,,laptop,read,,,
 9,R-NEU-001,1,R,neutral,word,好吗,hǎo ma,hao3 ma5,3 5,↘↗ ·,is that all right?,,laptop,read,,,
